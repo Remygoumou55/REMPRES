@@ -44,3 +44,8 @@ Le détail mot pour mot est dans `conversations/HISTORIQUE-CONVERSATIONS.md`.
 ## 7 novembre — Le client n'a pas les moyens de payer un avocat
 - Le client (élève, jeune, sans moyens) ne peut pas payer de relecture juridique et exige zéro risque de poursuite.
 - Proposition faite : **option B « faits réels anonymisés »** pour toutes les affaires qui touchent des personnes (sans pays, sans ville, sans nom, sans montant exact, sans source nommée : « dans un pays d'Afrique de l'Ouest, en 2026… », montants arrondis en ordre de grandeur), en gardant les **fiches pays** sur les lois et procédures (information publique, sans risque), et aucune mention de démolitions/décisions d'État nommées. Option A (pays + source, sans noms) jugée à risque très faible mais non nul. **En attente du choix du client.**
+
+## 9 décembre 2026 — Livre 6 « 360 dans les mines »
+- Cahier des charges reçu (guide des métiers de la mine, processus en 11 étapes avec validation entre chaque étape).
+- Étape 1 livrée : audit + cartographie niveau 1 (8 domaines, 29 familles, 2 dimensions transversales) → `06-360-dans-les-mines/ETAPE-1-AUDIT-ET-CARTOGRAPHIE-NIVEAU-1.md`.
+- Décisions attendues du client : pays prioritaires, mine artisanale (EMAPE) incluse ou non, ajouts/fusions de familles, relecteurs professionnels.

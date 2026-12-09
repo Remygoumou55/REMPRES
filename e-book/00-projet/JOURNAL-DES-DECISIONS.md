@@ -49,3 +49,4 @@ Le détail mot pour mot est dans `conversations/HISTORIQUE-CONVERSATIONS.md`.
 - Cahier des charges reçu (guide des métiers de la mine, processus en 11 étapes avec validation entre chaque étape).
 - Étape 1 livrée : audit + cartographie niveau 1 (8 domaines, 29 familles, 2 dimensions transversales) → `06-360-dans-les-mines/ETAPE-1-AUDIT-ET-CARTOGRAPHIE-NIVEAU-1.md`.
 - Décisions attendues du client : pays prioritaires, mine artisanale (EMAPE) incluse ou non, ajouts/fusions de familles, relecteurs professionnels.
+- Réponse du client : toute l'Afrique (pays très miniers), EMAPE exclue, 29 familles + F07/F15/F29/T2 validées, aucun relecteur professionnel (Claude seul responsable), minerais : or, bauxite, fer et tous les autres. Livre dense et ultra professionnel, 3 niveaux de langue, mises en situation à chaque chapitre. → 8 agents de recherche lancés (M1–M8).

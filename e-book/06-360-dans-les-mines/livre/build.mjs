@@ -11,7 +11,7 @@ const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const PHONE = process.env.PHONE === '1';
-const OUT = join(ROOT, 'dist', `360-dans-les-mines-bloc1${PHONE ? '-telephone' : '-A4'}.pdf`);
+const OUT = join(ROOT, 'dist', `360-dans-les-mines-blocs-1-2${PHONE ? '-telephone' : '-A4'}.pdf`);
 mkdirSync(join(ROOT, 'dist'), { recursive: true });
 
 const body = readdirSync(join(ROOT, 'src')).filter((f) => f.endsWith('.html')).sort()
@@ -39,7 +39,7 @@ function findPages() {
   const found = {};
   for (let p = 1; p <= n; p++) {
     const t = execFileSync('pdftotext', ['-f', String(p), '-l', String(p), OUT, '-']).toString();
-    for (const m of t.matchAll(/CHAPITRE (\d\d)/gi)) if (!found[m[1]]) found[m[1]] = p;
+    for (const m of t.matchAll(/CHAPITRE (\d\d)/g)) if (!found[m[1]]) found[m[1]] = p;
   }
   return { n, found };
 }

@@ -43,3 +43,4 @@ table.data { font-size: 10pt; }
 .check, .minerai { break-inside: avoid-page; }
 .minerai { display: block; }
 .minerai:not(.small) { break-inside: auto; } .minerai .mh { break-after: avoid; }
+.carte, .niveaux { grid-template-columns: 1fr; }

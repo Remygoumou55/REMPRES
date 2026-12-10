@@ -12,8 +12,9 @@ Guide pédagogique de référence sur le fonctionnement d'une mine et ses métie
 | Vérification | V1 (textes internationaux), V2 (chiffres), V3 (lois nationales), V4 (métiers + glossaire) : ✅ terminés (~80 sources lues en entier). V5 (loi sud-africaine + Code du cyanure) : ✅ terminé |
 | 4 | Cartographie niveau 2 (métiers et postes) | ✅ v0.1 livrée — `ETAPE-4-CARTOGRAPHIE-NIVEAU-2-METIERS.md` (~200 postes, hiérarchie, faux amis) |
 | 5 | Validation du niveau 2 | ✅ Validé le 10 déc. 2026 : liste conservée ; fiche complète (20 rubriques) pour ~60 métiers clés, fiche courte pour les autres ; codes officiels en annexe ; encadrés « Le grade ne donne pas toujours l'autorité » et « Lire une offre d'emploi minière » |
-| 6 | Cartographie niveau 3 (variantes) | ⏳ Enquête W1–W4 en cours |
-| 4 à 11 | Métiers, variantes, plan, rédaction, situations, images, contrôle qualité | ⏸ Pas commencé (interdit avant validation) |
+| Variantes | W1 (postes, organigrammes), W2 (codes du travail), W3 (site et minerai), W4 (habilitations) | ✅ 4 rapports dans `recherches/` |
+| 6-7 | Cartographie niveau 3 (variantes) + mise à jour de la liste (v0.2) | ✅ v0.1 livrée — `ETAPE-6-7-CARTOGRAPHIE-NIVEAU-3-VARIANTES.md` · ⏳ validation du client attendue |
+| 8 à 11 | Plan, rédaction, situations, images, contrôle qualité | ⏸ Pas commencé (attend la validation des étapes 6-7) |
 
 ## Règles propres à ce livre
 - Ne jamais présenter une procédure de site comme universelle ; mention « À vérifier dans les procédures et consignes de votre site ».

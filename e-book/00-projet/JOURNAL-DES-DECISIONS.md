@@ -56,3 +56,5 @@ Le détail mot pour mot est dans `conversations/HISTORIQUE-CONVERSATIONS.md`.
 - Vérification V1–V4 terminée (environ 80 sources lues en entier ; nombreuses corrections des rapports M). V5 lancé (loi sud-africaine MHSA, Code du cyanure).
 - Étape 4 livrée : cartographie niveau 2, environ 200 métiers et postes dans 29 familles + T1/T2, hiérarchie indicative (exemple ghanéen vérifié), faux amis. Décisions demandées : liste, fiches complètes pour environ 60 métiers clés, codes en annexe.
 - Client : « Ok » → étape 4 validée avec les recommandations (liste conservée, ~60 fiches complètes + fiches courtes, codes en annexe, encadrés « grade ≠ autorité » et « lire une offre d'emploi »). Lancement de l'étape 6 (variantes) avec 4 agents W1–W4.
+- Rapports W1–W4 reçus (postes confirmés, codes du travail de 9 pays, variantes site × minerai, habilitations par pays).
+- Étapes 6-7 livrées : `ETAPE-6-7-CARTOGRAPHIE-NIVEAU-3-VARIANTES.md` (7 facteurs de variation, liste des métiers v0.2, matrices site et minerai, habilitations et codes du travail par pays, sous-traitance, tri général/pays/site/variante, limites). Décisions D1–D6 demandées au client.

@@ -58,3 +58,5 @@ Le détail mot pour mot est dans `conversations/HISTORIQUE-CONVERSATIONS.md`.
 - Client : « Ok » → étape 4 validée avec les recommandations (liste conservée, ~60 fiches complètes + fiches courtes, codes en annexe, encadrés « grade ≠ autorité » et « lire une offre d'emploi »). Lancement de l'étape 6 (variantes) avec 4 agents W1–W4.
 - Rapports W1–W4 reçus (postes confirmés, codes du travail de 9 pays, variantes site × minerai, habilitations par pays).
 - Étapes 6-7 livrées : `ETAPE-6-7-CARTOGRAPHIE-NIVEAU-3-VARIANTES.md` (7 facteurs de variation, liste des métiers v0.2, matrices site et minerai, habilitations et codes du travail par pays, sous-traitance, tri général/pays/site/variante, limites). Décisions D1–D6 demandées au client.
+- Client : « Ok, je valide, passe à l'étape 8 » → étapes 6-7 validées avec les recommandations D1–D6.
+- Étape 8 livrée : `ETAPE-8-PLAN-DETAILLE-DU-LIVRE.md` (6 parties, 30 chapitres, 60 fiches complètes, 30 situations, 4 kits, ~150 images dont 25 schémas codés, sites fictifs Alpha/Bêta/Gamma, 4 personnages fictifs, ~250 p. A4). Décisions D1–D9 demandées.

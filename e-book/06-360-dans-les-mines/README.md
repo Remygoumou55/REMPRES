@@ -14,7 +14,9 @@ Guide pédagogique de référence sur le fonctionnement d'une mine et ses métie
 | 5 | Validation du niveau 2 | ✅ Validé le 10 déc. 2026 : liste conservée ; fiche complète (20 rubriques) pour ~60 métiers clés, fiche courte pour les autres ; codes officiels en annexe ; encadrés « Le grade ne donne pas toujours l'autorité » et « Lire une offre d'emploi minière » |
 | Variantes | W1 (postes, organigrammes), W2 (codes du travail), W3 (site et minerai), W4 (habilitations) | ✅ 4 rapports dans `recherches/` |
 | 6-7 | Cartographie niveau 3 (variantes) + mise à jour de la liste (v0.2) | ✅ v0.1 livrée — `ETAPE-6-7-CARTOGRAPHIE-NIVEAU-3-VARIANTES.md` · ⏳ validation du client attendue |
-| 8 à 11 | Plan, rédaction, situations, images, contrôle qualité | ⏸ Pas commencé (attend la validation des étapes 6-7) |
+| 6-7 (validation) | Validation de la cartographie complète | ✅ Validé le 10 déc. 2026 (« Ok, je valide ») |
+| 8 | Plan détaillé du livre | ✅ v0.1 livrée — `ETAPE-8-PLAN-DETAILLE-DU-LIVRE.md` (6 parties, 30 chapitres, 60 fiches complètes + ~140 courtes, 30 situations, 4 kits, ~150 images, ~250 p. A4) · ⏳ validation du client (décisions D1–D9) |
+| 9 à 11 | Rédaction par blocs (maquette d'abord), images, contrôle qualité | ⏸ Attend la validation du plan |
 
 ## Règles propres à ce livre
 - Ne jamais présenter une procédure de site comme universelle ; mention « À vérifier dans les procédures et consignes de votre site ».

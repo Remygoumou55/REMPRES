@@ -19,7 +19,7 @@
 @page { size: A4; margin: 16mm 16mm 18mm 16mm;
   @bottom-center { content: counter(page); font-family: "Inter"; font-weight: 800; font-size: 9.5pt; color: var(--anth); }
   @bottom-left { content: "360° dans les mines"; font-family: "Inter"; font-size: 7.5pt; letter-spacing: 1pt; text-transform: uppercase; color: #9aa0a8; }
-  @bottom-right { content: "Version de travail — blocs 1-2"; font-family: "Inter"; font-size: 7.5pt; color: #9aa0a8; }
+  @bottom-right { content: "Version de travail — blocs 1-3"; font-family: "Inter"; font-size: 7.5pt; color: #9aa0a8; }
 }
 @page cover { margin: 0; @bottom-center { content: none; } @bottom-left { content: none; } @bottom-right { content: none; } }
 * { box-sizing: border-box; }
@@ -250,3 +250,9 @@ h1.front-title { font-size: 22pt; font-weight: 900; margin: 0 0 4mm; }
 table.data.compact td, table.data.compact th { font-size: 8.6pt; padding: 3pt 4pt; }
 .box.verif ul { margin: 2pt 0 2pt 14pt; } .box.verif li { font-size: 9.8pt; margin-bottom: 3pt; }
 .box, .regle { display: inline-block; width: 100%; box-sizing: border-box; }
+
+/* Chapitre 13 : fiches danger */
+.danger { display: inline-block; width: 100%; box-sizing: border-box; break-inside: avoid; border: 0.8pt solid #e3d6d4; border-left: 4pt solid var(--rouge); border-radius: 3pt; padding: 4pt 7pt 3pt; margin: 4pt 0; background: #fff; }
+.danger .dh { font-family: var(--sans); font-weight: 700; font-size: 10pt; color: var(--anth); margin-bottom: 2pt; display: flex; align-items: center; gap: 5pt; }
+.danger .dh b { display: inline-flex; align-items: center; justify-content: center; width: 15pt; height: 15pt; border-radius: 50%; background: var(--rouge); color: #fff; font-size: 8.5pt; flex: none; }
+.danger p { margin: 0 0 2pt; font-size: 9pt; line-height: 1.38; }

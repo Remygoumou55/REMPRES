@@ -46,6 +46,12 @@ def head(letter, title, band, lead):
 
 
 # ------------------------------------------------------------------ A. Glossaire
+# Doublons : on garde la forme la plus complète (« Verse (à stériles) », « Raté de tir », « Purge »,
+# « Fiche de données de sécurité », « Cage / skip », « Travail à chaud »).
+SKIP = {'verse', 'rate', 'purger', 'fds', 'cage', 'skip', 'point chaud'}
+# Précisions ajoutées à la colonne indiquée (1 = En simple, 2 = En pro).
+AJOUT = {'droit de retrait': (2, ' Prévu par la loi de certains pays seulement (chapitre 9).'),
+         'roulement': (1, ' Sur un site, « roulement » veut aussi dire rotation des équipes.')}
 def annexe_a():
     seen = {}
     for f in CHAP_FILES + [os.path.join(SRC, '00-ouverture.html')]:
@@ -56,8 +62,10 @@ def annexe_a():
                 if len(cells) != 4:
                     continue
                 k = key(txt(cells[0]))
-                if k and k not in seen:
+                if k and k not in seen and k not in SKIP:
                     seen[k] = [c.strip() for c in cells]
+    for k, (col, add) in AJOUT.items():
+        seen[k][col] = seen[k][col] + add
     rows = sorted(seen.items(), key=lambda kv: kv[0])
     out = [head('A', 'Glossaire', 'Glossaire · les mots de la mine',
                 f'Les {len(rows)} mots expliqués en bas de page dans le livre, rangés par ordre alphabétique. '
@@ -94,7 +102,7 @@ def annexe_a():
 # (n°, métier, CITP-08, CNP 2021, O*NET, autres repères)
 CODES = [
     (1, 'Directeur de mine', '1322', '80010', '—', 'ESCO 1322.1 ; OFO 2017-132201'),
-    (2, 'Chargé(e) des ressources humaines et du recrutement', '1212 ; 2423', '11200', '—', '—'),
+    (2, 'Chargé(e) des ressources humaines et du recrutement', '1212 ; 2423', '11200 ; 12101', '—', '—'),
     (3, "Animateur d'induction et formateur métier", '2424', '41210', '—', '—'),
     (4, 'Gestionnaire de contrats', '—', '—', '—', '—'),
     (5, 'Agent de liaison communautaire', '—', '42201', '—', '—'),
@@ -152,14 +160,14 @@ CODES = [
     (55, 'Sauveteur minier', '—', '—', '—', 'ESCO 5411.1.3'),
     (56, 'Agent de sûreté', '5414', '64410', '—', 'ROME K2503'),
     (57, "Opérateur de parc à résidus et d'épaississeur", '—', '94100', '—', '—'),
-    (58, 'Technicien de surveillance environnementale', '2133 (spécialistes)', '—', '—', 'ESCO 2143.1.1 ; ROME A1312'),
+    (58, 'Technicien de surveillance environnementale', '—', '—', '—', 'Repères du niveau cadre (spécialiste ou responsable environnement) : CITP 2133 ; ESCO 2143.1.1 ; ROME A1312'),
     (59, 'Magasinier', '4321', '14401', '—', 'ROME N1110'),
     (60, 'Agent de camp et des services hôteliers', '9112', '—', '—', '—'),
 ]
 
 AUTRES_CODES = [
     ('Instructeur de sauvetage minier', 'ch. 22', 'CNP 41210 (appellation)'),
-    ('Agent de pointage, lampiste, opérateur de convoyeur', 'ch. 25', 'CNP 84100'),
+    ('Lampiste, opérateur de convoyeur (fond)', 'ch. 25', 'CNP 84100'),
     ('Peseur (opérateur de pont-bascule)', 'ch. 26', 'CITP 4321 ; CNP 85110 ; O*NET 43-5111'),
     ("Agent d'expédition et de documents", 'ch. 26', 'CNP 14400 ; ROME N1308'),
     ("Manœuvre d'usine", 'ch. 26', 'CNP 95100'),
@@ -173,7 +181,7 @@ AUTRES_CODES = [
     ('Manœuvre aux résidus', 'ch. 29', 'CNP 95100 (appellation)'),
     ('Acheteur', 'ch. 29', 'CITP 3323 ; CNP 12102'),
     ('Cuisinier / aide-cuisinier', 'ch. 29', 'CITP 5120'),
-    ('Conducteur de bus du personnel', 'ch. 25', 'CITP 8331'),
+    ('Conducteur de bus ou de véhicule de personnel', 'ch. 25', 'CITP 8331'),
     ('Mineur de fonçage et de creusement', 'ch. 29', 'CNP 83100 ; ROME F1401 (appellation « fonceur de puits »)'),
 ]
 
@@ -202,7 +210,7 @@ def annexe_b():
     for n, m, citp, cnp, onet, autres in CODES:
         out.append(f'    <tr><td><b>{n}</b></td><td>{m}</td><td>{citp}</td><td>{cnp}</td><td>{onet}</td><td>{autres}</td></tr>\n')
     out.append('''  </table>
-  <p class="small">Tableau B.1 — Un même code peut couvrir plusieurs métiers : la CNP 83100 regroupe par exemple les mineurs, les conducteurs de LHD et de jumbo et les boulonneurs. Le code CITP 2133 (spécialistes de la protection de l'environnement) est un repère pour le niveau cadre de la fiche 58.</p>
+  <p class="small">Tableau B.1 — Un même code peut couvrir plusieurs métiers : la CNP 83100 regroupe par exemple les mineurs, les conducteurs de LHD et de jumbo et les boulonneurs.</p>
 
   <h2>Quelques métiers en fiche courte</h2>
   <table class="data compact longue">
@@ -214,7 +222,7 @@ def annexe_b():
   <div class="box verif"><span class="bt">À vérifier</span>
     <p>Les classifications sont mises à jour régulièrement : un code peut changer de numéro ou d'intitulé. Avant de citer un code dans un dossier officiel, vérifie-le sur le site de l'organisme qui la publie. Dans ton pays, une classification nationale des métiers peut aussi exister : demande-la au service public de l'emploi.</p>
   </div>
-  <p class="small">Sources : OIT, CITP-08 (intitulés français officiels) ; Emploi et Développement social Canada, CNP 2021 ; O*NET OnLine ; ESCO ; France Travail, ROME ; Afrique du Sud, OFO (listes 2017 et 2019). Codes relevés pendant la recherche de 2026 (étape 4 du projet) et cités dans les fiches des chapitres 22 à 29.</p>
+  <p class="small">Sources : OIT, CITP-08 (intitulés français officiels) ; Emploi et Développement social Canada, CNP 2021 ; O*NET OnLine ; ESCO ; France Travail, ROME ; Afrique du Sud, OFO (listes 2017 et 2019). Codes relevés en 2026 dans les classifications officielles ; une partie d'entre eux est citée dans les fiches des chapitres 22 à 29.</p>
 </section>
 ''')
     return ''.join(out)
@@ -225,16 +233,16 @@ PAYS = [
     ('Afrique du Sud', [
         ('Textes cités', 'Mine Health and Safety Act 29 of 1996 (MHSA), modifiée par l\'Act 74 of 2008 ; règlements de la MHSA (livret du Mine Health and Safety Council, 2018).'),
         ('Personnes désignées', "Le manager est nommé par l'employeur (MHSA, art. 3(1)(a)). Au-delà de 50 personnes au fond en même temps : une personne titulaire d'un certificat de directeur de mine, nommée par écrit. Le shift boss est nommé (pas de « certificat de shift boss ») et doit avoir un certificat permanent de boutefeu (règl. 2.15)."),
-        ('Certificats et autorisations', "Boutefeu : nomination écrite et certificat de tir pour la classe de mine (règl. 4.4, 22.4). Machiniste d'extraction et encageur : certificats d'État (règl. 16.83, 16.88). Engins mobiles : formation, évaluation, autorisation écrite et licence interne de l'employeur (règl. 8.10.23). Électricien : qualification ou compétence reconnue par la MQA, plus expérience (règl. 22.16). Géomètre : certificat d'État pour les mines souterraines ou utilisant les explosifs (règl. 17.1). Premiers secours : au plus tous les 3 ans (règl. 24.7). Sauveteur : licence, moins de 46 ans, tests réguliers (règl. 16.5)."),
+        ('Certificats et autorisations', "Boutefeu : nomination écrite et certificat de tir pour la classe de mine (règl. 4.4, 22.4). Machiniste d'extraction et encageur : certificats d'État (règl. 16.83, 16.88). Engins mobiles : formation, évaluation, autorisation écrite et licence interne de l'employeur (règl. 8.10.23). Personne compétente pour les travaux électriques : qualification d'électricien ou de millwright, ou compétence reconnue par la MQA, et 2 ans d'expérience (règl. 22.16.3-22.16.4). Géomètre : certificat d'État pour les mines souterraines ou utilisant les explosifs (règl. 17.1). Premiers secours : au plus tous les 3 ans (règl. 24.7). Sauveteur : licence, moins de 46 ans, tests réguliers (règl. 16.5)."),
         ('Droit de quitter un danger', 'Explicite (MHSA, art. 23).'),
         ('Représentation', 'Représentants en santé-sécurité dès 20 salariés ; comité dès 100 (MHSA, art. 25 et suivants).'),
-        ('Accidents', "Enquête commencée dans les 10 jours, avec le représentant en santé-sécurité ; rapport à l'inspecteur sous 30 jours (MHSA, art. 11)."),
+        ('Accidents', "Enquête commencée dans les 10 jours, avec le représentant en santé-sécurité ; rapport à l'inspecteur principal et au comité sous 30 jours (MHSA, art. 11(5))."),
         ('Autres repères', 'Mesures d\'hygiène obligatoires à partir de 82 dB(A) sur 8 heures et au-delà de 25 °C humide ou 32 °C sec (règl. 9.2). Convention 176 de l\'OIT ratifiée.'),
-        ('Chapitres', '7, 9, 13, 14, 15, 17, 20, 22 à 28'),
+        ('Chapitres', '3, 4, 5, 7, 9, 13, 14, 15, 17, 20, 22 à 28'),
     ]),
     ('Ghana', [
         ('Textes cités', 'Labour Act, 2003 (Act 651) ; Minerals and Mining (Health, Safety and Technical) Regulations, 2012 (L.I. 2182) ; Minerals and Mining (Explosives) Regulations, 2012 (L.I. 2177) ; L.I. 2431 (2020).'),
-        ('Autorité', "Chief Inspector of Mines (inspection des mines) ; examens de compétence : Minerals Commission. Un inspecteur peut ordonner par écrit l'arrêt et le retrait des personnes (L.I. 2182, règl. 2(5))."),
+        ('Autorité', "Chief Inspector of Mines (inspection des mines) ; conditions d'accès aux certificats de l'encadrement publiées par la Minerals Commission (chapitre 20). Un inspecteur peut ordonner par écrit l'arrêt et le retrait des personnes (L.I. 2182, règl. 2(5))."),
         ('Personnes désignées', "Manager certifié, approuvé par le Chief Inspector avant le début des travaux et présent en permanence (règl. 33-34). Underground manager, mine superintendent, mine captain, shift boss et foreman : certificats de compétence (règl. 36-37, 45). Le manager reste personnellement responsable, même pour le personnel des sous-traitants (règl. 55). Ingénieur électricien compétent nommé par écrit (règl. 352)."),
         ('Certificats et autorisations', "Boutefeu : certificat de 5 ans au plus (L.I. 2177, règl. 21). Magasinier d'explosifs : certificat (L.I. 2177, règl. 143). Machiniste d'extraction : certificat et visite médicale au moins tous les 6 mois (L.I. 2182, règl. 450-451). Signaleurs du puits nommés par écrit après examen (règl. 447). Plans souterrains : géomètre certifié (règl. 57). Parc à résidus : ingénieur qualifié approuvé et audit annuel indépendant (règl. 269, 272). Secouriste cyanure : certificat de 12 mois (règl. 222). Brigades de sauvetage : au moins 5 personnes, 12 exercices par an dont 6 au fond (règl. 548)."),
         ('Âges', "Pas de « young person » (18 à moins de 21 ans) dans une mine souterraine (Labour Act, s. 58 et 175) ; personne de moins de 21 ans là où des explosifs sont stockés ou utilisés (L.I. 2177, règl. 51)."),
@@ -243,7 +251,7 @@ PAYS = [
         ('Santé', "Labour Act : visite médicale prévue pour les jeunes travailleurs (s. 59) ; EPI fournis « at no cost to the worker » (s. 118). Mines : aptitude évaluée avant le travail, examen payé par le manager (L.I. 2182, règl. 512)."),
         ('Durée du travail', "8 h par jour et 40 h par semaine ; pour les postes, moyenne sur 4 semaines au plus ; au fond, le temps compte dès l'entrée dans la cage (Labour Act, s. 33, 36, 39)."),
         ('Accidents', "7 jours selon le Labour Act, délais miniers plus courts dans le L.I. 2182 ; ne pas modifier les lieux d'un accident grave, sauf pour sauver ou écarter un danger (règl. 26(4))."),
-        ('Chapitres', '7, 9, 10, 13, 15, 17 à 20, 22 à 30'),
+        ('Chapitres', '3, 4, 6, 7, 8, 9, 10, 13, 15, 17 à 20, 22 à 30'),
     ]),
     ('Guinée', [
         ('Textes cités', 'Code minier (loi n° 2011-06 du 9 septembre 2011, modifiée par la loi n° 2013-53 du 8 avril 2013, version consolidée) ; Code du travail (loi L/2014/072/CNT du 10 janvier 2014).'),
@@ -309,7 +317,7 @@ PAYS = [
     ]),
     ('Namibie', [
         ('Textes cités', 'Radiation Protection and Waste Disposal Regulations, GN 221 de 2011.'),
-        ('Personnes désignées', 'Le responsable de la radioprotection peut arrêter immédiatement un travail dangereux (règl. 17).'),
+        ('Personnes désignées', 'Le titulaire de la licence doit donner au responsable de la radioprotection le pouvoir d\'arrêter immédiatement un travail dangereux du point de vue des rayonnements (règl. 17).'),
         ('Chapitres', '5, 7, 14, 28'),
     ]),
     ('Zambie', [
@@ -356,7 +364,7 @@ def annexe_c():
 # ------------------------------------------------------------------ D. Sources
 # (groupe, libellé, portée, niveau, motif de recherche dans les listes de sources des chapitres)
 NIV = {'T': 'Texte officiel lu', 'N': 'Norme ou guide volontaire lu', 'D': 'Donnée publique officielle',
-       'E': "Chiffre publié par l'entreprise", 'R': 'Référence (classification, dictionnaire)',
+       'E': "Chiffre publié par l'entreprise", 'A': "Chiffre publié par l'association professionnelle", 'R': 'Référence (classification, dictionnaire)',
        'P': 'Presse ou source promotionnelle', 'X': 'Échantillon de documents publics'}
 SOURCES = [
     ('Textes internationaux', [
@@ -364,11 +372,11 @@ SOURCES = [
         ("OIT, note technique de 2018 sur la Convention n° 176 (ratifications africaines) ; communiqué OIT de juin 2026", 'International', 'D', r'note technique'),
         ("OIT, Convention n° 155 sur la sécurité et la santé des travailleurs, 1981", 'Pays qui l\'ont ratifiée', 'T', r'Convention n° 155'),
         ("OIT, Recommandation n° 183, 1995", 'International', 'N', r'Recommandation n° 183'),
-        ("OIT, recueil de directives pratiques « Sécurité et santé dans les mines à ciel ouvert », 2018", 'International (non obligatoire)', 'N', r'ciel ouvert'),
+        ("OIT, recueil de directives pratiques « Sécurité et santé dans les mines à ciel ouvert », 2018", 'International (non obligatoire)', 'N', r'ciel ouvert|recueil 2018'),
         ("OIT, recueil de directives pratiques « Safety and health in underground coalmines », adopté en 2006", 'International (non obligatoire)', 'N', r'charbon souterraines|underground coalmines'),
         ("SFI (Groupe Banque mondiale), Directives environnementales, sanitaires et sécuritaires pour l'exploitation minière, 10 décembre 2007 ; Directives EHS générales, 2007", 'Volontaire (financement)', 'N', r'SFI'),
         ("ICMM, Health and Safety Critical Control Management, 2015 ; Critical Control Management: Good Practice Guide, 2026", 'Volontaire (membres ICMM)', 'N', r'Critical Control'),
-        ("ICMM, pages sur la performance sécurité des membres (2024, 2025) ; rapport Benchmarking 2025", 'Membres ICMM', 'E', r'Benchmarking|performance sécurité'),
+        ("ICMM, pages sur la performance sécurité des membres (2024, 2025) ; rapport Benchmarking 2025", 'Membres ICMM', 'A', r'Benchmarking|performance sécurité'),
         ("ICMM, PNUE, PRI, Global Industry Standard on Tailings Management (GISTM), août 2020", 'Volontaire', 'N', r'GISTM|Tailings Management'),
         ("International Cyanide Management Institute, Code international de gestion du cyanure", 'Volontaire (mines d\'or et d\'argent signataires)', 'N', r'cyanure|Cyanide'),
         ("Principes volontaires sur la sécurité et les droits de l'homme, 2000", 'Volontaire', 'N', r'Principes volontaires'),
@@ -376,7 +384,7 @@ SOURCES = [
     ('Lois et règlements nationaux', [
         ("Afrique du Sud, Mine Health and Safety Act 29 of 1996 (modifiée par l'Act 74 of 2008)", 'Afrique du Sud', 'T', r'Mine Health and Safety Act|MHSA 29'),
         ("Afrique du Sud, règlements de la MHSA (livret du Mine Health and Safety Council, 2018 ; GN 86 de 2008)", 'Afrique du Sud', 'T', r'livret|règlements, règl\. 16\.5'),
-        ("Afrique du Sud, liste des certificats de compétence du ministère des Ressources minérales", 'Afrique du Sud', 'T', r'certificats de compétence du ministère'),
+        ("Afrique du Sud, liste des certificats de compétence du ministère des Ressources minérales", 'Afrique du Sud', 'D', r'certificats de compétence du ministère'),
         ("Ghana, Minerals and Mining (Health, Safety and Technical) Regulations, 2012 (L.I. 2182)", 'Ghana', 'T', r'L\.I\. 2182'),
         ("Ghana, Minerals and Mining (Explosives) Regulations, 2012 (L.I. 2177)", 'Ghana', 'T', r'L\.I\. 2177'),
         ("Ghana, L.I. 2431 (2020)", 'Ghana', 'T', r'L\.I\. 2431'),
@@ -406,7 +414,7 @@ SOURCES = [
         ("ITIE Guinée (rapport 2023) ; ITIE RDC (rapport 2022) ; ZEITI Zambie (rapports 2023 et 2024)", 'Guinée, RDC, Zambie', 'D', r'ITIE|ZEITI'),
         ("Mine Health and Safety Council (Afrique du Sud), rapport annuel 2024/25", 'Afrique du Sud', 'D', r'MHSC, rapport|Mine Health and Safety Council, rapport|Mine Health and Safety Council \(Afrique du Sud\)'),
         ("Banque mondiale, page de la Southern Africa TB in the Mining Sector Initiative", 'Afrique australe', 'D', r'TB in the Mining'),
-        ("Rapports publics d'entreprises minières (sans les nommer) : rapport annuel et rapport de durabilité 2024 d'une mine d'or de Mauritanie ; rapports techniques NI 43-101 de 2019 (Burkina Faso) et de 2021 (Côte d'Ivoire)", 'Sites précis', 'E', r'Rapports publics d.entreprises|Rapport de durabilité 2024'),
+        ("Rapports publics d'entreprises minières (sans les nommer) : rapport annuel et rapport de durabilité 2024 d'une mine d'or d'Afrique de l'Ouest ; rapports techniques NI 43-101 de 2019 (Burkina Faso) et de 2021 (Côte d'Ivoire)", 'Sites précis', 'E', r'Rapports publics d.entreprises|Rapport de durabilité 2024'),
     ]),
     ('Classifications des métiers', [
         ("OIT, Classification internationale type des professions (CITP-08)", 'International', 'R', r'CITP'),
@@ -422,7 +430,7 @@ SOURCES = [
     ]),
     ('Presse, offres d\'emploi et autres documents publics', [
         ("Offres d'emploi minières publiées en Afrique (2023-2026), citées sans nommer les entreprises", 'Afrique de l\'Ouest surtout', 'X', r"[Oo]ffres d.emploi"),
-        ("Guineenews, entretien avec le premier conducteur guinéen du Transguinéen ; AllAfrica, communiqué « Simandou Academy », 13 octobre 2026", 'Guinée', 'P', r'Guineenews'),
+        ("Guineenews, entretien avec un conducteur guinéen du Transguinéen ; AllAfrica, communiqué sur une académie de formation, 13 octobre 2026", 'Guinée', 'P', r'Guineenews'),
         ("AllAfrica, contenu de partenariat, 21 novembre 2023 (source promotionnelle, citée comme telle)", 'Guinée', 'P', r'contenu de partenariat'),
     ]),
 ]
@@ -484,7 +492,7 @@ ALIAS = [
     ('Shift boss', 24), ('Contrôleur de mine', 27), ('Guide de circulation', 28), ('Pompiste d\'exhaure', 48),
     ('Officier HSE', 50), ('Surintendant HSE', 49), ('Secouriste de site', 53), ("Opérateur d'épaississeur", 57),
     ('Agent des services hôteliers', 60), ('Formateur métier', 3), ('Chargé(e) du recrutement', 2),
-    ('Manager désigné par la loi', 1), ('Opérateur de culbuteur', 38), ('Pompiste d\'exhaure', 48),
+    ('Manager désigné par la loi', 1), ('Opérateur de culbuteur', 38),
 ]
 
 

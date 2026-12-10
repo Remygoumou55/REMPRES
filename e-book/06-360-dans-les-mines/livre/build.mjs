@@ -54,7 +54,11 @@ function findPages() {
     const q = flat(unesc(m[1]));
     let start = found['ch:' + m[2]] ?? 1;
     while (start < n && !texts[start].includes('lesautresmetiersd')) start++;
-    for (let p = start; p <= n; p++) if (texts[p].includes(q)) { found['q:' + m[1] + ` data-from="${m[2]}"`] = p; break; }
+    // On ne cherche jamais dans les annexes ; si le nom est introuvable (mot coupé), on renvoie au début du tableau.
+    const stop = found['ch:A'] ?? n + 1;
+    let pg = start;
+    for (let p = start; p < stop; p++) if (texts[p].includes(q)) { pg = p; break; }
+    found['q:' + m[1] + ` data-from="${m[2]}"`] = pg;
   }
   return { n, found };
 }

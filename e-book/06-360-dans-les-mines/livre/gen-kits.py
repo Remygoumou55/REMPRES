@@ -73,7 +73,7 @@ MUST = '<p class="must">À vérifier dans les procédures et consignes de votre 
 # ====================================================================== KIT 1
 LEXIQUE = ['angle mort', 'badge', 'causerie', 'chef de poste', 'chute de terrain', 'coactivité', 'consignation',
            'contremaître', 'droit de retrait', 'énergie stockée', 'epi', 'espace confiné', 'évaluation des risques',
-           'fin d\'alerte', 'fiche de données de sécurité', 'front', 'habilitation', 'hse', 'induction', 'manœuvre',
+           'fin d\'alerte', 'fiche de données de sécurité', 'front', 'habilitation', 'hse', 'induction',
            'parc à résidus', 'permis de feu', 'permis de travail', 'plan d\'urgence', 'point de rassemblement',
            'poste', 'poste d\'entrée', 'presque-accident', 'procédure', 'puits', 'raté de tir', 'règles d\'or',
            'relève', 'rotation', 'sous tension', 'sous-traitant', 'soutènement', 'tombereau', 'travail à chaud',
@@ -140,6 +140,7 @@ def kit1():
   <div class="box simple"><span class="bt">En simple</span>
     <p>Les EPI sont la <b>dernière barrière</b> : d'abord, on élimine ou on contrôle le risque à la source (chapitre 12). <span class="cle">Un EPI abîmé ou mal ajusté ne protège pas : signale-le et fais-le changer.</span> Chaque zone a sa liste d'EPI.</p>
   </div>
+  <p class="small">Exemples de points à regarder ; la vérification exacte est celle de ton site.</p>
   {fill_table(['EPI', 'Ce que je regarde avant de commencer', 'OK ?'], [[f'<b>{a}</b>', b, '☐ oui ☐ non'] for a, b in epi], ['26%', None, '14%'])}
   <div class="box verif"><span class="bt">À vérifier</span>
     <p>La liste des EPI de chaque zone, la façon de les vérifier et la date de remplacement sont fixées par ton site et montrées à l'induction.</p>
@@ -150,8 +151,8 @@ def kit1():
         ("S'arrêter une minute avant chaque tâche", "Qu'est-ce qui peut mal tourner ? Qu'est-ce que je fais pour l'éviter ? (chapitre 12)"),
         ("Ne faire que ce pour quoi je suis formé et autorisé", "Si on me demande autre chose, je le dis calmement et je demande qui peut me montrer (chapitre 18)."),
         ('Porter mes EPI', 'Et les faire changer s\'ils sont abîmés (chapitre 12).'),
-        ('Mon cadenas, ma vie', "Isoler, poser mon propre cadenas, vérifier l'absence d'énergie. Le cadenas d'un autre ne me protège pas (chapitre 12)."),
-        ("Rester loin des engins en mouvement", "Ne jamais entrer dans leur zone de manœuvre ; établir le contact avec le conducteur avant de bouger (chapitre 13, situation 1)."),
+        ('Mon cadenas, ma vie', "Avant d'intervenir : énergie isolée selon la procédure, par une personne autorisée ; je pose mon propre cadenas ; on vérifie l'absence d'énergie. Le cadenas d'un autre ne me protège pas (chapitres 12 et 13)."),
+        ("Rester loin des engins en mouvement", "Ne jamais entrer dans leur zone de manœuvre ; établir le contact avec le conducteur avant de bouger (chapitre 13 ; situation 1 du chapitre 30)."),
         ('Jamais sous une charge, jamais sous un toit non soutenu', '(chapitre 13)'),
         ('Respecter la zone de tir', "Personne n'entre avant la fin d'alerte officielle (chapitre 4)."),
         ("Devant un danger grave : stop", "Arrêter l'action dangereuse, se mettre en sécurité, prévenir, ne pas improviser (chapitres 13 et 30)."),
@@ -177,8 +178,10 @@ def kit1():
     miss = []
     for k in LEXIQUE:
         if k in gloss:
-            c = gloss[k][0]
-            lex.append(f'<tr><td><b>{c[0]}</b></td><td><i>{c[3]}</i></td><td>{c[1]}</td></tr>')
+            c = list(gloss[k][0])
+            if k == 'droit de retrait':
+                c[1] += ' Il dépend du pays et du site (chapitre 9).'
+            lex.append((sortkey(c[0]), f'<tr><td><b>{c[0]}</b></td><td><i>{c[3]}</i></td><td>{c[1]}</td></tr>'))
         else:
             miss.append(k)
     if miss:
@@ -186,10 +189,15 @@ def kit1():
     out.append(page('Kit 1 · Page 6', 'Mini-lexique français-anglais', f'''
   <p>Les mots que tu entendras dès les premiers jours, souvent en anglais. La liste complète est dans l'annexe A du livre.</p>
   <table class="data compact longue lexique"><tr><th style="width:24%">Français</th><th style="width:26%">Anglais</th><th>En simple</th></tr>
-  {''.join(lex)}
+  {''.join(r for _, r in sorted(lex))}
   </table>
 '''))
     return ''.join(out)
+
+
+def sortkey(s):
+    s = unicodedata.normalize('NFD', s.lower())
+    return ''.join(ch for ch in s if unicodedata.category(ch) != 'Mn')
 
 
 def load_gloss():
@@ -366,7 +374,7 @@ def kit3():
         ('Personnes qui délivrent les permis de travail', 'Procédure du site (ch. 12)'),
         ('Personnes qui autorisent la conduite des engins', 'Afrique du Sud : règl. 8.10.23 (ch. 17, 24, 25)'),
         ('Responsable du parc à résidus ; ingénieur de la digue', 'Ghana : règl. 269, 272 ; GISTM (volontaire) (ch. 16, 29)'),
-        ('Responsable de la radioprotection (si concerné)', 'Namibie : GN 221/2011, règl. 17 ; RDC : art. 404 bis (ch. 5, 28)'),
+        ('Responsable de la radioprotection (si concerné)', 'Namibie : GN 221/2011, règl. 17 (pouvoir d\'arrêt donné au responsable) ; RDC : obligation de radioprotection de l\'opérateur minier, art. 404 bis (ch. 5, 14, 28)'),
         ('Secouristes, brigade de sauvetage, équipe d\'intervention', 'Ghana : règl. 534, 548 ; Afrique du Sud : règl. 16.5, 24.7 (ch. 15, 28)'),
         ('Représentants des travailleurs et comité de sécurité', 'Seuils selon le pays (ch. 9)'),
         ('Responsable de contrat pour chaque sous-traitant', 'Organisation du site (ch. 10, 22)'),
@@ -390,7 +398,7 @@ def kit3():
             'Les obligations de contenu local qui s\'appliquent (emploi, achats) sont connues.']
     out.append(page('Kit 3 · Outil 2', "La checklist d'intégration d'un sous-traitant", f'''
   <div class="box simple"><span class="bt">En simple</span>
-    <p>Selon la Convention 176 de l'OIT, l'employeur responsable de la mine coordonne la sécurité et en est le « premier responsable » (art. 12). <span class="cle">Les règles de sécurité du site s'appliquent à tous, quel que soit l'employeur</span> (chapitre 10).</p>
+    <p>Selon la Convention 176 de l'OIT (pour les pays qui l'ont ratifiée), l'employeur responsable de la mine coordonne la sécurité et en est le « premier responsable » (art. 12). <span class="cle">Les règles de sécurité du site s'appliquent à tous, quel que soit l'employeur</span> (chapitre 10).</p>
   </div>
   {check('Avant le démarrage des travaux', sous)}
   <div class="box verif"><span class="bt">Dans certains pays</span>
@@ -479,6 +487,7 @@ def kit4():
   </div>
   <table class="data compact"><tr><th style="width:22%">Pays</th><th>Ce que disent les textes lus</th></tr>{rows}</table>
   <p class="small">D'après les chapitres 17 et 20 et l'annexe C. Les textes peuvent avoir changé : vérifie auprès de l'administration des mines de ton pays.</p>
+  {MUST}
   {fill_table(['Mes certificats et attestations', 'Délivré par', 'Date', 'Valable jusqu\'au'], [], ['40%', '25%', '15%', None], blank=5)}
 '''))
     out.append(page('Kit 4 · Outil 4', 'Un modèle de CV pour le secteur minier', f'''

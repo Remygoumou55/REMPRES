@@ -1,0 +1,187 @@
+/* Livre 6 « 360° dans les mines » — charte proposée (maquette v0.1)
+   Anthracite + jaune sécurité + blanc. Titres : Inter. Texte : Charter. */
+:root {
+  --ink: #1f2328;        /* texte */
+  --anth: #262b33;       /* anthracite */
+  --anth2: #3a414c;
+  --jaune: #ffc20e;      /* jaune sécurité */
+  --jaune-pale: #fff4cc;
+  --gris: #f2f3f5;
+  --gris2: #d9dce1;
+  --muted: #6b7280;
+  --vert: #1f7a4d;  --vert-pale: #e7f4ec;
+  --rouge: #b42318; --rouge-pale: #fdecea;
+  --bleu: #1d4e89;  --bleu-pale: #e8eef7;
+  --violet: #6b3fa0; --violet-pale: #f1ebf8;
+  --serif: "Bitstream Charter", "Charter", "DejaVu Serif", serif;
+  --sans: "Inter", "Liberation Sans", sans-serif;
+}
+@page { size: A4; margin: 16mm 16mm 18mm 16mm;
+  @bottom-center { content: counter(page); font-family: "Inter"; font-weight: 800; font-size: 9.5pt; color: var(--anth); }
+  @bottom-left { content: "360° dans les mines"; font-family: "Inter"; font-size: 7.5pt; letter-spacing: 1pt; text-transform: uppercase; color: #9aa0a8; }
+  @bottom-right { content: "Maquette v0.1 — non définitif"; font-family: "Inter"; font-size: 7.5pt; color: #9aa0a8; }
+}
+@page cover { margin: 0; @bottom-center { content: none; } @bottom-left { content: none; } @bottom-right { content: none; } }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: var(--serif); font-size: 11pt; line-height: 1.5; color: var(--ink); hyphens: auto; }
+h1, h2, h3, h4 { font-family: var(--sans); color: var(--anth); line-height: 1.2; margin: 0; hyphens: none; }
+h2 { font-size: 14pt; font-weight: 800; margin: 12pt 0 5pt; }
+h2::before { content: ""; display: inline-block; width: 9pt; height: 9pt; background: var(--jaune); margin-right: 6pt; vertical-align: 1pt; }
+h3 { font-size: 11.5pt; font-weight: 800; margin: 8pt 0 3pt; }
+p { margin: 0 0 6pt; }
+ul { margin: 0 0 6pt; padding-left: 14pt; } li { margin: 0 0 2pt; }
+.page { break-after: page; }
+.page:last-child { break-after: auto; }
+.small { font-size: 9pt; color: var(--muted); }
+b, strong { font-weight: 700; }
+
+/* ---------- Couverture ---------- */
+.cover { page: cover; width: 210mm; height: 297mm; position: relative; background: var(--anth); overflow: hidden; color: #fff; }
+.cover .stripes { position: absolute; left: 0; right: 0; top: 0; height: 14mm;
+  background: repeating-linear-gradient(-45deg, var(--jaune) 0 10mm, var(--anth) 10mm 20mm); }
+.cover .stripes.bottom { top: auto; bottom: 0; height: 9mm; }
+.cover .inner { position: absolute; left: 18mm; right: 18mm; top: 30mm; bottom: 22mm; display: flex; flex-direction: column; }
+.cover .collection { font-family: var(--sans); font-weight: 700; font-size: 9pt; letter-spacing: 3pt; text-transform: uppercase; color: var(--jaune); }
+.cover h1 { font-family: "Inter Display", var(--sans); font-weight: 900; font-size: 64pt; line-height: .95; letter-spacing: -1.5pt; color: #fff; margin: 8mm 0 4mm; text-transform: uppercase; }
+.cover h1 .deg { color: var(--jaune); }
+.cover .sub { font-family: var(--sans); font-weight: 600; font-size: 17pt; line-height: 1.3; color: #e8eaee; max-width: 160mm; }
+.cover .illu { flex: 1; margin: 9mm 0 7mm; border: 1.2pt dashed #6b7280; border-radius: 4pt; display: flex; align-items: center; justify-content: center; text-align: center; color: #9aa0a8; font-family: var(--sans); font-size: 10pt; padding: 10mm; }
+.cover .acc { display: flex; flex-wrap: wrap; gap: 3mm; }
+.cover .acc span { font-family: var(--sans); font-weight: 800; font-size: 10.5pt; background: var(--jaune); color: var(--anth); padding: 2.2mm 3.5mm; border-radius: 2pt; }
+.cover .foot { margin-top: 6mm; font-family: var(--sans); font-size: 8.5pt; color: #b8bdc5; }
+
+/* ---------- Ouverture de chapitre ---------- */
+.chap-band { display: flex; align-items: stretch; margin: 0 0 7mm; }
+.chap-band .part { background: var(--anth); color: var(--jaune); font-family: var(--sans); font-weight: 800; font-size: 8.5pt; letter-spacing: 2pt; text-transform: uppercase; padding: 3mm 4mm; }
+.chap-band .part-name { flex: 1; background: var(--gris); font-family: var(--sans); font-weight: 600; font-size: 8.5pt; letter-spacing: 1pt; text-transform: uppercase; color: var(--anth2); padding: 3mm 4mm; }
+.chap-head { display: flex; gap: 5mm; align-items: flex-start; margin-bottom: 4mm; }
+.chap-head .num { font-family: "Inter Display", var(--sans); font-weight: 900; font-size: 54pt; line-height: .8; color: var(--jaune); -webkit-text-stroke: 1pt var(--anth); }
+.chap-head .kicker { font-family: var(--sans); font-weight: 700; font-size: 8.5pt; letter-spacing: 2.5pt; text-transform: uppercase; color: var(--muted); }
+.chap-head h1 { font-size: 25pt; font-weight: 900; letter-spacing: -.3pt; margin-top: 1mm; }
+.lead { font-size: 12pt; color: var(--anth2); font-style: italic; margin: 0 0 4mm; }
+
+/* ---------- Encadrés ---------- */
+.box { position: relative; border: 1pt solid var(--gris2); border-radius: 3pt; padding: 12pt 10pt 6pt; margin: 12pt 0 9pt; break-inside: avoid; }
+.box > .bt { position: absolute; top: -7pt; left: 9pt; font-family: var(--sans); font-weight: 800; font-size: 7.8pt; letter-spacing: 1.2pt; text-transform: uppercase; padding: 1.5pt 7pt; border-radius: 2pt; background: var(--anth); color: #fff; }
+.box.simple { background: var(--jaune-pale); border-color: var(--jaune); }
+.box.simple > .bt { background: var(--jaune); color: var(--anth); }
+.box.pro { background: var(--gris); border-color: var(--anth2); border-left: 4pt solid var(--anth); }
+.box.pro > .bt { background: var(--anth); color: var(--jaune); }
+.box.toi { background: #fff; border: 1.5pt solid var(--anth); }
+.box.toi > .bt { background: var(--jaune); color: var(--anth); }
+.box.verif { background: #fff; border: 1.2pt dashed var(--anth2); }
+.box.verif > .bt { background: #fff; color: var(--anth); border: 1pt dashed var(--anth2); }
+.box p:last-child, .box ul:last-child { margin-bottom: 4pt; }
+.must { font-family: var(--sans); font-weight: 700; font-size: 9.5pt; color: var(--anth); }
+
+.duo { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; break-inside: avoid; margin: 9pt 0; }
+.duo .box { margin: 6pt 0 0; }
+.box.bien { background: var(--vert-pale); border-color: var(--vert); } .box.bien > .bt { background: var(--vert); }
+.box.mal { background: var(--rouge-pale); border-color: var(--rouge); } .box.mal > .bt { background: var(--rouge); }
+
+/* « D'où vient cette règle ? » : 4 pictogrammes */
+.regle { break-inside: avoid; margin: 10pt 0; border: 1pt solid var(--gris2); border-radius: 3pt; overflow: hidden; }
+.regle .rh { background: var(--anth); color: #fff; font-family: var(--sans); font-weight: 800; font-size: 8.5pt; letter-spacing: 1.2pt; text-transform: uppercase; padding: 4pt 9pt; }
+.regle .row { display: grid; grid-template-columns: 27mm 1fr; border-top: 1pt solid var(--gris2); }
+.regle .row:first-of-type { border-top: 0; }
+.tag { font-family: var(--sans); font-weight: 800; font-size: 7.5pt; letter-spacing: .8pt; text-transform: uppercase; padding: 5pt 6pt; display: flex; align-items: center; gap: 4pt; }
+.tag i { font-style: normal; display: inline-flex; width: 14pt; height: 14pt; border-radius: 50%; align-items: center; justify-content: center; color: #fff; font-size: 7.5pt; flex: 0 0 14pt; }
+.tag.int { background: var(--bleu-pale); color: var(--bleu); } .tag.int i { background: var(--bleu); }
+.tag.pays { background: var(--vert-pale); color: var(--vert); } .tag.pays i { background: var(--vert); }
+.tag.site { background: var(--jaune-pale); color: #7a5a00; } .tag.site i { background: #c79300; }
+.tag.var { background: var(--violet-pale); color: var(--violet); } .tag.var i { background: var(--violet); }
+.regle .txt { padding: 5pt 8pt; font-size: 10pt; line-height: 1.4; }
+.regle .txt .src { font-family: var(--sans); font-size: 7.5pt; color: var(--muted); }
+
+/* Tableaux */
+table.data { width: 100%; border-collapse: collapse; font-size: 9.5pt; line-height: 1.35; margin: 4pt 0 8pt; break-inside: avoid; }
+table.data th { background: var(--anth); color: #fff; font-family: var(--sans); font-weight: 700; font-size: 8pt; text-align: left; padding: 4pt 6pt; }
+table.data td { border-bottom: 1pt solid var(--gris2); padding: 4pt 6pt; vertical-align: top; }
+table.data tr:nth-child(even) td { background: #fafafb; }
+
+/* Figures */
+figure { margin: 6pt 0 9pt; break-inside: avoid; }
+figure svg { width: 100%; height: auto; display: block; }
+figcaption { font-family: var(--sans); font-size: 8pt; color: var(--muted); margin-top: 3pt; }
+.ph { border: 1.2pt dashed #9aa0a8; border-radius: 3pt; background: repeating-linear-gradient(45deg, #f7f7f8 0 6pt, #fff 6pt 12pt); display: flex; align-items: center; justify-content: center; text-align: center; font-family: var(--sans); font-size: 8.5pt; color: var(--muted); padding: 6mm; }
+
+/* « Les mots de la page » : toujours entier, en bas */
+.mots { break-inside: avoid; margin-top: 10pt; border-top: 2.5pt solid var(--jaune); padding-top: 3pt; }
+.mots .mh { font-family: var(--sans); font-weight: 800; font-size: 7.8pt; letter-spacing: 1.5pt; text-transform: uppercase; color: var(--anth); margin-bottom: 2pt; }
+.mots table { width: 100%; border-collapse: collapse; font-size: 8.5pt; line-height: 1.3; }
+.mots th { font-family: var(--sans); font-size: 7pt; text-transform: uppercase; letter-spacing: .8pt; color: var(--muted); text-align: left; padding: 1pt 4pt; font-weight: 700; }
+.mots td { padding: 2.5pt 4pt; border-bottom: .6pt solid var(--gris2); vertical-align: top; }
+.mots td:first-child { font-family: var(--sans); font-weight: 800; color: var(--anth); white-space: nowrap; }
+.mots td:last-child { font-style: italic; color: var(--muted); white-space: nowrap; }
+
+/* ---------- Fiche métier ---------- */
+.fiche-top { background: var(--anth); color: #fff; border-radius: 3pt; padding: 5mm 6mm 4mm; margin-bottom: 4mm; display: grid; grid-template-columns: 1fr 52mm; gap: 5mm; }
+.fiche-top .k { font-family: var(--sans); font-weight: 800; font-size: 8pt; letter-spacing: 2pt; text-transform: uppercase; color: var(--jaune); }
+.fiche-top h1 { color: #fff; font-size: 23pt; font-weight: 900; margin: 1.5mm 0 1mm; }
+.fiche-top .alias { font-family: var(--sans); font-size: 9pt; color: #cfd3da; }
+.fiche-top .alias i { color: #fff; }
+.ident { font-family: var(--sans); font-size: 8pt; line-height: 1.35; }
+.ident div { display: flex; justify-content: space-between; gap: 3mm; border-bottom: .6pt solid #4b5360; padding: 1.6pt 0; }
+.ident div span:first-child { color: #aab0b9; text-transform: uppercase; letter-spacing: .6pt; font-size: 7pt; padding-top: 1pt; }
+.ident div span:last-child { color: #fff; font-weight: 700; text-align: right; }
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 6mm; }
+.blk { break-inside: avoid; margin-bottom: 4mm; }
+.blk h3 { font-size: 9pt; letter-spacing: 1.4pt; text-transform: uppercase; color: var(--anth); border-bottom: 1.5pt solid var(--jaune); padding-bottom: 2pt; margin: 0 0 4pt; }
+.blk h3 .r { float: right; font-weight: 600; color: #9aa0a8; letter-spacing: 0; font-size: 7pt; padding-top: 1.5pt; }
+.blk p, .blk li { font-size: 10pt; line-height: 1.42; }
+.danger-list li::marker { color: var(--rouge); }
+.photo-row { display: grid; grid-template-columns: 1fr; margin-bottom: 4mm; }
+.photo-row .ph { height: 50mm; }
+.pays-line { font-size: 9.8pt; margin: 0 0 3pt; }
+.pays-line b { font-family: var(--sans); font-size: 8pt; text-transform: uppercase; letter-spacing: .6pt; color: var(--vert); }
+.mini-sit { border-left: 3pt solid var(--jaune); padding: 2pt 0 2pt 7pt; margin: 0 0 6pt; font-size: 10pt; }
+.mini-sit b.t { font-family: var(--sans); font-size: 9pt; }
+
+/* ---------- Situation ---------- */
+.sit-head { display: grid; grid-template-columns: 30mm 1fr; gap: 0; margin-bottom: 4mm; border: 1.5pt solid var(--anth); border-radius: 3pt; overflow: hidden; }
+.sit-head .n { background: var(--jaune); font-family: "Inter Display", var(--sans); font-weight: 900; font-size: 34pt; color: var(--anth); display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1; }
+.sit-head .n small { font-size: 7pt; letter-spacing: 1.5pt; font-weight: 800; margin-bottom: 2pt; }
+.sit-head .t { padding: 4mm 5mm; }
+.sit-head .t .k { font-family: var(--sans); font-weight: 800; font-size: 8pt; letter-spacing: 2pt; text-transform: uppercase; color: var(--muted); }
+.sit-head .t h1 { font-size: 21pt; font-weight: 900; margin: 1mm 0 1.5mm; }
+.chips span { display: inline-block; font-family: var(--sans); font-size: 7.5pt; font-weight: 700; background: var(--gris); border-radius: 10pt; padding: 1.5pt 6pt; margin: 0 2pt 2pt 0; color: var(--anth2); }
+.chips span.fict { background: var(--anth); color: #fff; }
+.sit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm 5mm; }
+.sb { break-inside: avoid; border-top: 2pt solid var(--anth); padding-top: 3pt; }
+.sb h3 { font-size: 8.5pt; letter-spacing: 1.2pt; text-transform: uppercase; margin: 0 0 3pt; display: flex; gap: 4pt; align-items: center; }
+.sb h3 i { font-style: normal; display: inline-flex; width: 13pt; height: 13pt; border-radius: 50%; background: var(--anth); color: var(--jaune); font-size: 7pt; align-items: center; justify-content: center; }
+.sb p, .sb li { font-size: 9.8pt; line-height: 1.4; }
+.sb.full { grid-column: 1 / -1; }
+.sb.go { border-color: var(--vert); } .sb.go h3 i { background: var(--vert); color: #fff; }
+.sb.no { border-color: var(--rouge); } .sb.no h3 i { background: var(--rouge); color: #fff; }
+.sb.key { border-color: var(--jaune); background: var(--jaune-pale); padding: 4pt 6pt 2pt; }
+.questions { margin-top: 4mm; background: var(--gris); border-radius: 3pt; padding: 3mm 4mm; break-inside: avoid; }
+.questions h3 { font-size: 8.5pt; letter-spacing: 1.2pt; text-transform: uppercase; margin: 0 0 2pt; }
+.questions ol { margin: 0; padding-left: 14pt; font-size: 9.8pt; }
+.demo-note { font-family: var(--sans); font-size: 7.5pt; color: var(--muted); border: .8pt solid var(--gris2); border-radius: 2pt; padding: 2pt 5pt; display: inline-block; margin-bottom: 3mm; }
+
+/* ---- Resserrage (v0.1b) : tenir chaque bloc dans sa page ---- */
+@page { margin: 13mm 14mm 15mm 14mm; }
+body { font-size: 10.4pt; line-height: 1.45; }
+.cover * { hyphens: none; }
+.chap-band { margin-bottom: 4mm; }
+.chap-head { margin-bottom: 2mm; } .chap-head .num { font-size: 46pt; } .chap-head h1 { font-size: 23pt; }
+.lead { font-size: 11pt; margin-bottom: 2mm; }
+.box { padding: 10pt 9pt 4pt; margin: 9pt 0 7pt; }
+figure { margin: 4pt 0 6pt; }
+figure svg { max-height: 50mm; }
+h2 { font-size: 13pt; margin: 8pt 0 4pt; }
+.regle { margin: 7pt 0; } .regle .txt { font-size: 9.3pt; padding: 3.5pt 7pt; } .tag { padding: 3.5pt 5pt; }
+.mots { margin-top: 7pt; } .mots table { font-size: 8pt; } .mots td { padding: 1.8pt 4pt; }
+.fiche-top { grid-template-columns: 1fr 64mm; padding: 4mm 5mm 3mm; margin-bottom: 3mm; } .fiche-top h1 { font-size: 21pt; }
+.intro-row { display: grid; grid-template-columns: 62mm 1fr; gap: 5mm; align-items: stretch; margin-bottom: 1mm; }
+.intro-row .ph { height: auto; min-height: 30mm; margin: 9pt 0 7pt; }
+.blk { margin-bottom: 2.5mm; } .blk p, .blk li { font-size: 9.6pt; line-height: 1.38; }
+.pays-line { font-size: 9.4pt; margin-bottom: 2pt; }
+.sit-head { margin-bottom: 3mm; } .sit-head .t { padding: 3mm 4mm; }
+.sit-grid { gap: 2.2mm 5mm; } .sb p, .sb li { font-size: 9.3pt; line-height: 1.36; }
+.questions { margin-top: 3mm; padding: 2mm 4mm; } .questions ol { font-size: 9.3pt; }
+table.data { font-size: 9pt; } table.data td { padding: 3pt 5pt; }
+.duo { margin: 0 0 4pt; }
+.tag i { font-family: var(--sans); font-weight: 900; }
+.duo { display: flex; gap: 4mm; } .duo > .box { flex: 1; margin-top: 8pt; }

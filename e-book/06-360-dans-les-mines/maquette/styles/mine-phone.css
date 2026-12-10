@@ -1,0 +1,39 @@
+/* Version téléphone : petite page, une colonne, texte plus grand. */
+@page { size: 108mm 192mm; margin: 9mm 7mm 12mm 7mm;
+  @bottom-left { content: none; } @bottom-right { content: none; } @bottom-center { font-size: 9pt; } }
+@page cover { size: 108mm 192mm; margin: 0; }
+body { font-size: 11.5pt; line-height: 1.5; }
+.cover { width: 108mm; height: 192mm; }
+.cover .stripes { height: 8mm; background: repeating-linear-gradient(-45deg, var(--jaune) 0 6mm, var(--anth) 6mm 12mm); }
+.cover .stripes.bottom { height: 5mm; }
+.cover .inner { left: 8mm; right: 8mm; top: 15mm; bottom: 11mm; }
+.cover .collection { font-size: 7pt; letter-spacing: 2pt; }
+.cover h1 { font-size: 36pt; margin: 4mm 0 2mm; letter-spacing: -.8pt; }
+.cover .sub { font-size: 11pt; }
+.cover .illu { margin: 5mm 0 4mm; font-size: 7.5pt; padding: 4mm; }
+.cover .acc { gap: 1.5mm; } .cover .acc span { font-size: 7.5pt; padding: 1.3mm 2mm; }
+.cover .foot { font-size: 6.5pt; margin-top: 3mm; }
+.chap-band { margin-bottom: 4mm; } .chap-band .part, .chap-band .part-name { font-size: 7pt; padding: 2mm 2.5mm; letter-spacing: .8pt; }
+.chap-head .num { font-size: 38pt; } .chap-head h1 { font-size: 19pt; }
+.lead { font-size: 11.5pt; }
+h2 { font-size: 13pt; }
+.regle .row { grid-template-columns: 1fr; } .regle .txt { font-size: 10.5pt; }
+.mots table, .mots tbody, .mots tr, .mots td { display: block; } .mots th { display: none; }
+.mots tr { border-bottom: .6pt solid var(--gris2); padding: 2pt 0; }
+.mots td { border: 0; padding: 0 2pt; white-space: normal !important; font-size: 9.5pt; }
+.mots td:nth-child(2)::before { content: "En simple : "; font-family: var(--sans); font-size: 7.5pt; color: var(--muted); }
+.mots td:nth-child(3)::before { content: "En pro : "; font-family: var(--sans); font-size: 7.5pt; color: var(--muted); }
+.mots td:nth-child(4)::before { content: "Anglais : "; font-family: var(--sans); font-size: 7.5pt; color: var(--muted); font-style: normal; }
+.fiche-top { grid-template-columns: 1fr; padding: 4mm; } .fiche-top h1 { font-size: 19pt; }
+.cols, .duo, .sit-grid { display: block; }
+.duo .box, .sb { margin-bottom: 3mm; }
+.photo-row .ph { height: 38mm; }
+.blk p, .blk li, .sb p, .sb li { font-size: 11pt; }
+.sit-head { grid-template-columns: 18mm 1fr; } .sit-head .n { font-size: 24pt; } .sit-head .t h1 { font-size: 16pt; }
+table.data { font-size: 10pt; }
+.intro-row { display: block; } .intro-row .ph { min-height: 34mm; margin: 0 0 3mm; }
+.box, .regle, .mots, .sb, .blk { break-inside: avoid-page; page-break-inside: avoid; }
+.chap-head h1, .sit-head h1 { hyphens: none; }
+.box { display: inline-block; width: 100%; vertical-align: top; }
+.page.fiche1 { break-after: auto; }
+.blk { break-inside: auto; page-break-inside: auto; } .blk h3 { break-after: avoid; }

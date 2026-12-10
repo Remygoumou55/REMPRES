@@ -16,7 +16,9 @@ Guide pédagogique de référence sur le fonctionnement d'une mine et ses métie
 | 6-7 | Cartographie niveau 3 (variantes) + mise à jour de la liste (v0.2) | ✅ v0.1 livrée — `ETAPE-6-7-CARTOGRAPHIE-NIVEAU-3-VARIANTES.md` · ⏳ validation du client attendue |
 | 6-7 (validation) | Validation de la cartographie complète | ✅ Validé le 10 déc. 2026 (« Ok, je valide ») |
 | 8 | Plan détaillé du livre | ✅ v0.1 livrée — `ETAPE-8-PLAN-DETAILLE-DU-LIVRE.md` (6 parties, 30 chapitres, 60 fiches complètes + ~140 courtes, 30 situations, 4 kits, ~150 images, ~250 p. A4) · ⏳ validation du client (décisions D1–D9) |
-| 9 à 11 | Rédaction par blocs (maquette d'abord), images, contrôle qualité | ⏸ Attend la validation du plan |
+| 8 (validation) | Validation du plan | ✅ Validé le 10 déc. 2026 (« Ok, je valide, commence par la maquette ») |
+| 9 — Bloc 0 | Maquette (couverture, ouverture de chapitre, fiche métier, situation) | ✅ v0.1 — `maquette/` (build : `node e-book/06-360-dans-les-mines/maquette/build.mjs`) → `maquette/dist/*.pdf` (A4 5 p., téléphone 14 p.) · ⏳ avis du client |
+| 9 à 11 | Rédaction des blocs 1 à 10, images, contrôle qualité | ⏸ Attend la validation de la maquette |
 
 ## Règles propres à ce livre
 - Ne jamais présenter une procédure de site comme universelle ; mention « À vérifier dans les procédures et consignes de votre site ».

@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><title>360° dans les mines — maquette v0.1</title>
+<link rel="stylesheet" href="styles/mine.css">
+<link rel="stylesheet" href="styles/mine-phone.css">
+</head><body>
+
+<!-- =============== PAGE 1 : COUVERTURE =============== -->
+<section class="cover page">
+  <div class="stripes"></div>
+  <div class="inner">
+    <div class="collection">Guide de terrain · Afrique</div>
+    <h1>360<span class="deg">°</span><br>dans les<br>mines</h1>
+    <div class="sub">Le guide des métiers, des règles et des réalités du terrain en Afrique</div>
+    <div class="illu">Emplacement de l'illustration de couverture<br>(équipe en équipements de protection devant une fosse, sans logo)<br>— prompt fourni à l'étape 10 —</div>
+    <div class="acc"><span>60 métiers expliqués</span><span>30 situations de terrain</span><span>11 minerais</span><span>Règles vérifiées pays par pays</span></div>
+    <div class="foot">Chiffres de l'accroche à confirmer à la fin de la rédaction.</div>
+  </div>
+  <div class="stripes bottom"></div>
+</section>
+
+<!-- =============== PAGE 2 : OUVERTURE DE CHAPITRE =============== -->
+<section class="page">
+  <div class="chap-band"><div class="part">Partie 1</div><div class="part-name">Comprendre la mine</div></div>
+  <div class="chap-head">
+    <div class="num">03</div>
+    <div><div class="kicker">Chapitre 03</div><h1>Les types de mines</h1></div>
+  </div>
+  <p class="lead">Fosse, galerie, carrière ou drague : le lieu change le travail, les dangers et même la façon de découper les métiers.</p>
+
+  <div class="box simple"><span class="bt">En simple</span>
+    <p>Il existe deux grandes façons d'aller chercher un minerai. On creuse <b>à ciel ouvert</b>, en enlevant la terre et la roche par le dessus. Ou on creuse <b>sous terre</b>, en descendant par un puits ou par une rampe. Autour de la mine, il y a souvent une usine, et parfois un chemin de fer et un port.</p>
+  </div>
+
+  <figure>
+    <svg viewBox="0 0 700 210" xmlns="http://www.w3.org/2000/svg" font-family="Inter" font-size="11">
+      <!-- ciel ouvert -->
+      <rect x="0" y="0" width="340" height="210" fill="#f2f3f5"/>
+      <text x="12" y="20" font-weight="800" font-size="12" fill="#262b33">MINE À CIEL OUVERT</text>
+      <path d="M0 70 H40 L60 90 H80 L100 110 H120 L140 130 H200 L220 110 H240 L260 90 H280 L300 70 H340 V210 H0 Z" fill="#c9b79c"/>
+      <path d="M0 70 H40 L60 90 H80 L100 110 H120 L140 130 H200 L220 110 H240 L260 90 H280 L300 70 H340" fill="none" stroke="#262b33" stroke-width="1.5"/>
+      <path d="M290 70 L305 48 H330 L340 58 V70 Z" fill="#a8977c" stroke="#262b33" stroke-width="1"/>
+      <rect x="150" y="118" width="22" height="10" fill="#ffc20e" stroke="#262b33"/><circle cx="155" cy="130" r="3" fill="#262b33"/><circle cx="168" cy="130" r="3" fill="#262b33"/>
+      <line x1="170" y1="150" x2="170" y2="131" stroke="#262b33"/><text x="128" y="164" fill="#262b33">fosse</text>
+      <line x1="90" y1="100" x2="60" y2="150" stroke="#262b33"/><text x="30" y="164" fill="#262b33">gradins</text>
+      <line x1="318" y1="50" x2="300" y2="34" stroke="#262b33"/><text x="230" y="32" fill="#262b33">verse à stériles</text>
+      <text x="12" y="198" font-size="9.5" fill="#6b7280">Chacun conduit ou commande sa machine.</text>
+      <!-- souterrain -->
+      <rect x="360" y="0" width="340" height="210" fill="#f2f3f5"/>
+      <text x="372" y="20" font-weight="800" font-size="12" fill="#262b33">MINE SOUTERRAINE</text>
+      <rect x="360" y="60" width="340" height="150" fill="#c9b79c"/>
+      <line x1="360" y1="60" x2="700" y2="60" stroke="#262b33" stroke-width="1.5"/>
+      <path d="M405 60 V28 M395 28 H415 M397 28 L405 40 L413 28" stroke="#262b33" stroke-width="1.5" fill="none"/>
+      <rect x="400" y="60" width="10" height="120" fill="#f2f3f5" stroke="#262b33"/>
+      <rect x="410" y="104" width="150" height="9" fill="#f2f3f5" stroke="#262b33"/>
+      <rect x="410" y="160" width="190" height="9" fill="#f2f3f5" stroke="#262b33"/>
+      <path d="M640 60 L560 104 M650 60 L572 104" stroke="#262b33" fill="none"/><path d="M640 60 L560 104 L572 104 L650 60 Z" fill="#f2f3f5"/>
+      <path d="M572 113 L612 160 M560 113 L600 160" stroke="#262b33"/><path d="M560 113 L600 160 L612 160 L572 113 Z" fill="#f2f3f5"/>
+      <line x1="430" y1="30" x2="412" y2="34" stroke="#262b33"/><text x="434" y="34" fill="#262b33">puits</text>
+      <text x="610" y="50" fill="#262b33">descenderie</text>
+      <text x="440" y="98" fill="#262b33">galerie (niveau 1)</text>
+      <text x="440" y="186" fill="#262b33">galerie (niveau 2)</text>
+      <text x="372" y="204" font-size="9.5" fill="#6b7280">Le mineur fait souvent plusieurs tâches.</text>
+    </svg>
+    <figcaption>Schéma 3.1 — Deux façons d'exploiter un gisement (schéma simplifié, sans échelle). Exemple de schéma dessiné en code : textes exacts, sans faute.</figcaption>
+  </figure>
+
+  <h2>Un même métier, deux mondes</h2>
+  <p>En surface, les tâches sont partagées entre des spécialistes : le foreur fore, le conducteur de pelle charge, le conducteur de tombereau transporte. Au fond, un même mineur fore, charge les explosifs, conduit la chargeuse et pose les boulons qui tiennent le toit. La classification officielle du Canada le montre bien : un seul groupe pour le mineur souterrain, deux groupes séparés en surface.</p>
+
+  <div class="regle">
+    <div class="rh">D'où vient cette règle ?</div>
+    <div class="row"><div class="tag int"><i>I</i>Internationale</div><div class="txt">« Aucune mine à ciel ouvert ne devrait être mise en exploitation sans la présence d'un géomètre compétent. » <span class="src">Recueil de directives pratiques de l'OIT, mines à ciel ouvert, 2018, § 677.</span></div></div>
+    <div class="row"><div class="tag pays"><i>P</i>Loi d'un pays</div><div class="txt">Au Ghana, le chef d'exploitation d'une mine qui utilise des explosifs doit avoir un certificat de compétence en minage. La règle ne vise pas les carrières. <span class="src">Ghana, L.I. 2182 (2012), règl. 37.</span></div></div>
+    <div class="row"><div class="tag site"><i>S</i>Règle du site</div><div class="txt">Les distances à respecter autour des engins, les circuits et la radio sont fixés par chaque site. <span class="src">À vérifier dans les procédures et consignes de votre site.</span></div></div>
+    <div class="row"><div class="tag var"><i>V</i>Variante</div><div class="txt">Mineur polyvalent au fond ; spécialistes en surface. <span class="src">CNP 2021 (Canada) : 83100 et 73402.</span></div></div>
+  </div>
+
+  <div class="mots">
+    <div class="mh">Les mots de la page</div>
+    <table>
+      <tr><th>Mot</th><th>En simple</th><th>En pro</th><th>Anglais</th></tr>
+      <tr><td>Fosse</td><td>Le grand trou creusé à ciel ouvert.</td><td>Excavation d'une exploitation à ciel ouvert.</td><td>open pit</td></tr>
+      <tr><td>Gradin</td><td>Une « marche » géante sur le bord de la fosse.</td><td>Palier d'exploitation délimité par une crête et un pied.</td><td>bench</td></tr>
+      <tr><td>Verse à stériles</td><td>Le tas de roche sans valeur.</td><td>Dépôt aménagé des stériles d'exploitation.</td><td>waste dump</td></tr>
+      <tr><td>Descenderie</td><td>La rampe qui descend sous terre.</td><td>Galerie inclinée d'accès pour les engins.</td><td>decline, ramp</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- =============== PAGES 3-4 : FICHE MÉTIER =============== -->
+<section class="page fiche1">
+  <div class="chap-band"><div class="part">Fiche 26</div><div class="part-name">Domaine III · Transport, circulation et dispatch (F14)</div></div>
+  <span class="demo-note">Texte de démonstration pour la mise en page. Le contenu définitif sera rédigé et vérifié au bloc 7.</span>
+  <div class="fiche-top">
+    <div>
+      <div class="k">Fiche métier</div>
+      <h1>Conducteur de tombereau</h1>
+      <div class="alias">Aussi appelé : conducteur de dumper, de camion-benne · <i>haul truck operator</i></div>
+    </div>
+    <div class="ident">
+      <div><span>Niveau</span><span>Qualifié (accès après formation)</span></div>
+      <div><span>Employeur</span><span>Exploitant ou sous-traitant</span></div>
+      <div><span>Sites</span><span>Ciel ouvert, carrière</span></div>
+      <div><span>Poste réglementé</span><span>Selon le pays</span></div>
+    </div>
+  </div>
+
+  <div class="intro-row">
+    <div class="ph">Illustration 26 — Conductrice dans la cabine d'un tombereau, en fosse, gilet haute visibilité, pas de logo.<br>(prompt fourni à l'étape 10)</div>
+    <div class="box simple"><span class="bt">En simple</span>
+      <p>Il conduit un très gros camion qui transporte le minerai et la roche, de la pelle jusqu'au concasseur, au stock ou à la verse.</p><p><b>Son but : transporter en toute sécurité la bonne matière au bon endroit.</b></p>
+    </div>
+  </div>
+
+  <div class="cols">
+    <div class="blk"><h3>Ce qu'il fait <span class="r">Rubriques 5 · 10</span></h3>
+      <ul><li>Fait le tour de l'engin avant de démarrer et signale tout défaut.</li><li>Se place sous la pelle pour être chargé, puis transporte et vide.</li><li>Respecte le plan de circulation, les priorités et la vitesse.</li><li>Reste en contact radio avec le dispatch.</li><li>Remplit le rapport de fin de poste.</li></ul></div>
+    <div class="blk"><h3>Où et avec quoi <span class="r">6 · 7</span></h3>
+      <p>Dans la fosse, sur les pistes et à la verse, de jour comme de nuit, avec la poussière et la chaleur.</p>
+      <p>Il utilise un tombereau rigide ou articulé, une radio et, sur beaucoup de sites, un système de suivi de la flotte qui affecte les camions en temps réel.</p></div>
+    <div class="blk"><h3>Avec qui <span class="r">8 · 9</span></h3>
+      <p><b>Responsable possible :</b> chef d'équipe ou superviseur de production, selon le site.</p>
+      <p><b>En contact avec :</b> conducteur de pelle, dispatcheur, signaleur, mécanicien, pneumaticien.</p></div>
+    <div class="blk"><h3>Ses limites <span class="r">11</span></h3>
+      <ul><li>Il ne change pas de circuit et n'entre pas dans une zone fermée sans autorisation.</li><li>Il ne répare pas lui-même ce qui ne relève pas de sa compétence.</li><li>Il ne conduit pas un engin pour lequel il n'est pas autorisé.</li></ul></div>
+  </div>
+
+  <div class="blk"><h3>Pour y arriver <span class="r">12</span></h3>
+    <p class="pays-line"><b>Partout :</b> formation à la conduite de l'engin et évaluation par l'employeur.</p>
+    <p class="pays-line"><b>Afrique du Sud :</b> une « licence » interne est délivrée par l'employeur. Elle porte une photo, les types d'engins et une date d'expiration, et le conducteur la garde sur lui (règl. 8.10.23).</p>
+    <p class="pays-line"><b>Ghana :</b> les conducteurs doivent être « compétents » et désignés par le manager (L.I. 2182).</p>
+    <p class="pays-line"><b>Autres pays :</b> à vérifier auprès de l'administration des mines.</p>
+  </div>
+
+  <div class="blk"><h3>Les dangers du poste <span class="r">13</span></h3>
+    <ul class="danger-list"><li><b>Angles morts</b> : un piéton ou un véhicule léger peut être invisible depuis la cabine.</li><li><b>Bords de gradin et de verse</b> : risque de chute de l'engin.</li><li><b>Fatigue</b>, surtout la nuit.</li><li><b>Pneus géants</b> : l'OIT écrit qu'un pneu de grande taille en surchauffe devrait être considéré comme une « bombe à retardement » (2018, § 414).</li></ul>
+  </div>
+</section>
+
+<section class="page">
+  <div class="duo">
+    <div class="box mal"><span class="bt">Erreur à éviter</span><p>Croire qu'un piéton t'a vu parce que tu l'as vu. Avancer quand tu as un doute.</p></div>
+    <div class="box bien"><span class="bt">Bonne habitude</span><p>Arrêter l'engin dès que tu perds de vue une personne. Attendre le contact (radio ou signe convenu) avant de repartir.</p></div>
+  </div>
+
+  <div class="box toi"><span class="bt">Et si c'était toi ?</span>
+    <div class="mini-sit"><b class="t">Le pneu qui chauffe.</b> En fin de cycle, tu sens une odeur de caoutchouc brûlé à l'arrière. <b>Réaction générale :</b> tu t'arrêtes dans un endroit sûr, tu préviens le dispatch, tu suis la consigne du site et tu ne t'approches pas du pneu. → Situation complète n° 4.</div>
+    <div class="mini-sit"><b class="t">Le message radio mal compris.</b> Le dispatch t'envoie vers un point de vidage que tu ne connais pas. <b>Réaction générale :</b> tu fais répéter, tu reformules, et tu ne pars pas tant que ce n'est pas clair. → Situation complète n° 18.</div>
+  </div>
+
+  <div class="blk"><h3>Variantes selon le site <span class="r">18</span></h3>
+    <table class="data">
+      <tr><th style="width:24%">Selon…</th><th>Ce qui change</th></tr>
+      <tr><td><b>Type de site</b></td><td>Ciel ouvert : grands tombereaux et longues pistes. Carrière : engins plus petits. Au fond, on utilise des camions bas sur rampe (à confirmer pour chaque mine).</td></tr>
+      <tr><td><b>Minerai</b></td><td>Peu de différence pour la conduite. Les points de vidage et les règles de poussière changent.</td></tr>
+      <tr><td><b>Employeur</b></td><td>Souvent un sous-traitant. Exemple : à Lafigué (Côte d'Ivoire), les 300 opérateurs de production prévus étaient chez le sous-traitant minier (rapport technique de 2021, prévision).</td></tr>
+    </table>
+  </div>
+
+  <div class="box verif"><span class="bt">À vérifier sur ton site</span>
+    <ul><li>Les priorités, les distances et les vitesses.</li><li>Les mots et les signes utilisés à la radio.</li><li>Ce qu'il faut faire en cas de panne sur la piste.</li><li>Qui peut t'autoriser à conduire un autre engin.</li></ul>
+    <p class="must">À vérifier dans les procédures et consignes de votre site.</p>
+  </div>
+
+  <div class="box pro"><span class="bt">Niveau pro</span>
+    <p>Les codes officiels de ce métier (CITP, CNP, O*NET, ROME, ESCO) sont dans l'<b>annexe B</b>. Les textes cités sont : Afrique du Sud, règlements de la loi sur la santé et la sécurité dans les mines (MHSA), règl. 8.10.23 ; Ghana, L.I. 2182 (2012) ; recueil de directives pratiques de l'OIT, mines à ciel ouvert (2018), § 9.19.</p>
+  </div>
+
+  <div class="mots">
+    <div class="mh">Les mots du métier</div>
+    <table>
+      <tr><th>Mot</th><th>En simple</th><th>En pro</th><th>Anglais</th></tr>
+      <tr><td>Tombereau</td><td>Le très gros camion de la mine.</td><td>Engin de transport à benne basculante, rigide ou articulé.</td><td>haul truck</td></tr>
+      <tr><td>Angle mort</td><td>Ce que le conducteur ne voit pas.</td><td>Zone non visible depuis le poste de conduite.</td><td>blind spot</td></tr>
+      <tr><td>Dispatch</td><td>Le centre qui dit aux camions où aller.</td><td>Salle de régulation et d'affectation de la flotte.</td><td>dispatch</td></tr>
+      <tr><td>Merlon</td><td>La butte de terre au bord de la piste.</td><td>Levée de sécurité en bord de piste ou de gradin.</td><td>safety berm</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- =============== PAGE 5 : SITUATION =============== -->
+<section class="page">
+  <div class="chap-band"><div class="part">Partie 6</div><div class="part-name">Et si c'était toi ? · 30 situations de terrain</div></div>
+  <div class="sit-head">
+    <div class="n"><small>SITUATION</small>01</div>
+    <div class="t"><div class="k">Circulation engins-piétons</div><h1>Le camion qui ne te voit pas</h1>
+      <div class="chips"><span class="fict">Cas fictif</span><span>Site Alpha · or · ciel ouvert</span><span>Conducteur de tombereau</span><span>Manœuvre</span><span>Signaleur</span></div></div>
+  </div>
+
+  <div class="sit-grid">
+    <div class="sb full"><h3><i>1</i>Contexte</h3><p>Poste de jour, dans la fosse. Mariam, nouvelle manœuvre, doit apporter un outil à un collègue de l'autre côté de la zone de chargement. Un tombereau recule vers la pelle. Le chemin le plus court passe derrière lui.</p></div>
+    <div class="sb"><h3><i>2</i>Le danger</h3><p>Le conducteur ne voit pas ce qui se passe juste derrière et sur les côtés de son engin. Un piéton peut être écrasé sans que le conducteur s'en rende compte.</p></div>
+    <div class="sb key"><h3><i>3</i>Ce qu'il faut comprendre</h3><p>« Je le vois, donc il me voit » est faux. Un très gros engin a de grands angles morts. Le piéton est toujours le plus faible.</p></div>
+    <div class="sb go"><h3><i>4</i>Conduite prudente</h3><ul><li>Ne pas entrer dans la zone de manœuvre d'un engin.</li><li>S'arrêter à distance et attendre.</li><li>Établir le contact avec le conducteur (radio ou signe convenu sur le site) avant de bouger.</li><li>Passer par le chemin prévu, même s'il est plus long.</li></ul></div>
+    <div class="sb no"><h3><i>5</i>Ce qu'il ne faut pas faire</h3><ul><li>Passer derrière ou entre des engins en mouvement.</li><li>Faire un signe de la main et supposer qu'il a été vu.</li><li>Courir pour « gagner du temps ».</li></ul></div>
+    <div class="sb"><h3><i>6</i>Qui prévenir (selon le site)</h3><p>Le chef d'équipe, le signaleur ou le dispatch si un piéton doit traverser. L'officier HSE pour signaler un presque-accident.</p></div>
+    <div class="sb"><h3><i>7</i>Conséquences possibles</h3><p>Blessure grave ou mort. Arrêt du chantier, enquête, traumatisme pour le conducteur et l'équipe.</p></div>
+    <div class="sb"><h3><i>8</i>Prévention</h3><p>Plan de circulation qui sépare piétons et engins ; formation aux angles morts dès l'induction ; règles de contact claires ; déclaration des presque-accidents.</p></div>
+    <div class="sb"><h3><i>9</i>Variante selon le site</h3><p>Certains sites interdisent tout piéton dans la fosse sans véhicule ou sans accompagnement. D'autres équipent les engins de caméras ou de détecteurs.</p></div>
+    <div class="sb full"><h3><i>10</i>À vérifier dans les procédures locales</h3><p>Les distances minimales autour des engins, les signes et mots de contact, les zones interdites aux piétons. <b>À vérifier dans les procédures et consignes de votre site.</b></p></div>
+  </div>
+
+  <div class="questions"><h3>Pour en discuter (formateurs HSE)</h3>
+    <ol><li>Sur ton site, comment un piéton établit-il le contact avec un conducteur ?</li><li>Où sont les angles morts du plus gros engin de ton site ?</li><li>Pourquoi le chemin le plus court est-il souvent le plus dangereux ?</li></ol>
+  </div>
+</section>
+
+</body></html>

@@ -19,7 +19,7 @@
 @page { size: A4; margin: 16mm 16mm 18mm 16mm;
   @bottom-center { content: counter(page); font-family: "Inter"; font-weight: 800; font-size: 9.5pt; color: var(--anth); }
   @bottom-left { content: "360° dans les mines"; font-family: "Inter"; font-size: 7.5pt; letter-spacing: 1pt; text-transform: uppercase; color: #9aa0a8; }
-  @bottom-right { content: "Version de travail — blocs 1-4"; font-family: "Inter"; font-size: 7.5pt; color: #9aa0a8; }
+  @bottom-right { content: "Version de travail — blocs 1-5"; font-family: "Inter"; font-size: 7.5pt; color: #9aa0a8; }
 }
 @page cover { margin: 0; @bottom-center { content: none; } @bottom-left { content: none; } @bottom-right { content: none; } }
 * { box-sizing: border-box; }
@@ -188,6 +188,9 @@ table.data { font-size: 9pt; } table.data td { padding: 3pt 5pt; }
 
 /* ---- Livre (bloc 1) ---- */
 .chapter { break-before: page; }
+.fiche { break-before: page; }
+table.data.longue { break-inside: auto; }
+table.data.longue tr { break-inside: avoid; }
 .front { break-before: page; }
 h1.front-title { font-size: 22pt; font-weight: 900; margin: 0 0 4mm; }
 .kick { font-family: var(--sans); font-weight: 700; font-size: 8.5pt; letter-spacing: 2.5pt; text-transform: uppercase; color: var(--muted); margin-bottom: 1mm; }

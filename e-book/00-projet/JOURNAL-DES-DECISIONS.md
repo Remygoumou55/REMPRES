@@ -51,3 +51,7 @@ Le détail mot pour mot est dans `conversations/HISTORIQUE-CONVERSATIONS.md`.
 - Décisions attendues du client : pays prioritaires, mine artisanale (EMAPE) incluse ou non, ajouts/fusions de familles, relecteurs professionnels.
 - Réponse du client : toute l'Afrique (pays très miniers), EMAPE exclue, 29 familles + F07/F15/F29/T2 validées, aucun relecteur professionnel (Claude seul responsable), minerais : or, bauxite, fer et tous les autres. Livre dense et ultra professionnel, 3 niveaux de langue, mises en situation à chaque chapitre. → 8 agents de recherche lancés (M1–M8).
 - Enquête M1–M8 terminée : toutes les sources vues en extraits (réseau bloqué). Le client a approuvé l'ouverture de 54 sites officiels (OIT, USGS, ICMM, IFC, régulateurs, bases de lois, terminologie, référentiels métiers). Vague de vérification V1–V4 lancée.
+
+## 10 décembre 2026
+- Vérification V1–V4 terminée (environ 80 sources lues en entier ; nombreuses corrections des rapports M). V5 lancé (loi sud-africaine MHSA, Code du cyanure).
+- Étape 4 livrée : cartographie niveau 2, environ 200 métiers et postes dans 29 familles + T1/T2, hiérarchie indicative (exemple ghanéen vérifié), faux amis. Décisions demandées : liste, fiches complètes pour environ 60 métiers clés, codes en annexe.

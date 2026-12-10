@@ -18,8 +18,9 @@ Guide pédagogique de référence sur le fonctionnement d'une mine et ses métie
 | 8 | Plan détaillé du livre | ✅ v0.1 livrée — `ETAPE-8-PLAN-DETAILLE-DU-LIVRE.md` (6 parties, 30 chapitres, 60 fiches complètes + ~140 courtes, 30 situations, 4 kits, ~150 images, ~250 p. A4) · ⏳ validation du client (décisions D1–D9) |
 | 8 (validation) | Validation du plan | ✅ Validé le 10 déc. 2026 (« Ok, je valide, commence par la maquette ») |
 | 9 — Bloc 0 | Maquette (couverture, ouverture de chapitre, fiche métier, situation) | ✅ v0.1 — `maquette/` (build : `node e-book/06-360-dans-les-mines/maquette/build.mjs`) → `maquette/dist/*.pdf` (A4 5 p., téléphone 14 p.) · ✅ Validée le 10 déc. 2026 |
-| 9 — Bloc 1 | Ouverture + Partie 1 (ch. 1 à 5 : la mine en Afrique, cycle de vie, types de mines, du rocher au produit, 11 fiches minerais) | ✅ v0.1 — `livre/` (build : `node e-book/06-360-dans-les-mines/livre/build.mjs`, `PHONE=1` pour la version téléphone) → `livre/dist/*.pdf` (A4 27 p., téléphone 77 p.). Vérifié par un agent indépendant (23 points corrigés). · ⏳ avis du client |
-| 9 à 11 | Rédaction des blocs 2 à 10, images, contrôle qualité | ⏸ Attend la validation du bloc 1 |
+| 9 — Bloc 1 | Ouverture + Partie 1 (ch. 1 à 5 : la mine en Afrique, cycle de vie, types de mines, du rocher au produit, 11 fiches minerais) | ✅ v0.1 — `livre/` (build : `node e-book/06-360-dans-les-mines/livre/build.mjs`, `PHONE=1` pour la version téléphone) → `livre/dist/*.pdf`. Vérifié par un agent indépendant (23 points corrigés). · ✅ Validé le 10 déc. 2026 (+ résumé « L'essentiel à retenir », phrases clés surlignées) |
+| 9 — Bloc 2 | Partie 2 (ch. 6 à 10 : carte des métiers, hiérarchie et autorité, origine des règles, droits et devoirs par pays, sous-traitance) | ✅ v0.1 — PDF cumulés `livre/dist/360-dans-les-mines-blocs-1-2-*.pdf` (A4 48 p., téléphone 145 p.). Vérifié par un agent indépendant (14 points corrigés). · ⏳ avis du client |
+| 9 à 11 | Rédaction des blocs 3 à 10, images, contrôle qualité | ⏸ Attend la validation du bloc 2 |
 
 ## Règles propres à ce livre
 - Ne jamais présenter une procédure de site comme universelle ; mention « À vérifier dans les procédures et consignes de votre site ».

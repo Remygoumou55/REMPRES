@@ -11,7 +11,7 @@ const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const PHONE = process.env.PHONE === '1';
-const OUT = join(ROOT, 'dist', `360-dans-les-mines-blocs-1-3${PHONE ? '-telephone' : '-A4'}.pdf`);
+const OUT = join(ROOT, 'dist', `360-dans-les-mines-blocs-1-4${PHONE ? '-telephone' : '-A4'}.pdf`);
 mkdirSync(join(ROOT, 'dist'), { recursive: true });
 
 const body = readdirSync(join(ROOT, 'src')).filter((f) => f.endsWith('.html')).sort()

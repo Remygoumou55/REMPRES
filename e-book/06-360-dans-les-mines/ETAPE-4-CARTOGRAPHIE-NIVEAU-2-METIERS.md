@@ -402,7 +402,7 @@ Il n'y a pas de métiers propres à T1 : les mêmes métiers existent chez l'exp
 | Rôle | Repères | Statut |
 |---|---|---|
 | Délégué du personnel / représentant syndical | CNP 11200 (« Agent syndical ») ; O\*NET 13-1075 | ✅ (référentiels) ; ❓ statut légal par pays |
-| Représentant des travailleurs en santé-sécurité | Afrique du Sud : MHSA art. 25 et suivants (vérification en cours, agent V5) ; Convention OIT 176 (droits des représentants, lus par V1) | ❓ |
+| Représentant des travailleurs en santé-sécurité | Afrique du Sud : un représentant par poste et par lieu de travail désigné dès 20 salariés, comité santé-sécurité dès 100 salariés (MHSA art. 25 et suivants, lu par V5) ; Convention OIT 176 (droits des représentants, lus par V1) | ✅ (Afrique du Sud) ; ❓ autres pays |
 | Membre du comité d'hygiène et de sécurité | — | ❓ |
 
 ⚠️ **Constat vérifié :** ni le droit de retrait ni les représentants SST ne figurent dans les **codes miniers** lus. Ils relèvent probablement des **codes du travail** nationaux, pas encore lus. → À traiter à l'étape 6.
@@ -444,7 +444,8 @@ Il n'y a pas de métiers propres à T1 : les mêmes métiers existent chez l'exp
 
 ### 2.3 Hiérarchie administrative ≠ autorité fonctionnelle
 Certaines fonctions ne peuvent être exercées que par une personne **désignée par écrit** ou **titulaire d'un certificat**, quel que soit son rang. Exemples vérifiés :
-- **Manager légal** : désigné (Ghana rég. 33 ; Afrique du Sud MHSA art. 3, en cours de vérification).
+- **Manager légal** : désigné (Ghana rég. 33 ; Afrique du Sud : manager nommé en vertu de l'art. 3(1)(a) du MHSA, lu par V5).
+- **Chef de poste en Afrique du Sud** : pas de « certificat de shift boss » ; c'est une **nomination**, qui exige un certificat permanent de boutefeu (règlement 2.15.2, version 2018, lue par V5).
 - **Boutefeu** : certificat obligatoire (Ghana, Afrique du Sud, France, Canada).
 - **Patrouille incendie** désignée par écrit (Ghana rég. 49).
 - **Responsable technique des travaux** : au moins 7 ans d'expérience (Côte d'Ivoire, code minier 2014).

@@ -9,7 +9,7 @@ Guide pédagogique de référence sur le fonctionnement d'une mine et ses métie
 | 2 | Cartographie niveau 1 (familles) | ✅ Première version livrée — même fichier, partie B (8 domaines, 29 familles, 2 dimensions transversales) |
 | 3 | Validation du niveau 1 | ✅ Validé le 9 déc. 2026 (toute l'Afrique, EMAPE exclue, 29 familles + 4 ajouts, pas de relecteur → protocole qualité) — `DECISIONS-ET-PLAN-DE-RECHERCHE.md` |
 | Enquête | 8 agents de recherche M1 à M8 | ✅ 8 rapports reçus (~49 000 mots) dans `recherches/`, mais sources vues en extraits seulement (réseau bloqué) |
-| Vérification | V1 (textes internationaux), V2 (chiffres), V3 (lois nationales), V4 (métiers + glossaire) : ✅ terminés (~80 sources lues en entier). V5 (loi sud-africaine + Code du cyanure) : ⏳ en cours |
+| Vérification | V1 (textes internationaux), V2 (chiffres), V3 (lois nationales), V4 (métiers + glossaire) : ✅ terminés (~80 sources lues en entier). V5 (loi sud-africaine + Code du cyanure) : ✅ terminé |
 | 4 | Cartographie niveau 2 (métiers et postes) | ✅ v0.1 livrée — `ETAPE-4-CARTOGRAPHIE-NIVEAU-2-METIERS.md` (~200 postes, hiérarchie, faux amis) |
 | 5 | Validation du niveau 2 | ⏳ En attente du client |
 | 4 à 11 | Métiers, variantes, plan, rédaction, situations, images, contrôle qualité | ⏸ Pas commencé (interdit avant validation) |

@@ -272,3 +272,19 @@ table.sources-ann td { font-size: 8.6pt; }
 .index-cols .ix-l { font-family: var(--sans); font-weight: 900; color: var(--anth); font-size: 11pt; border-bottom: 1.2pt solid var(--jaune); margin: 5pt 0 2pt; break-after: avoid; }
 .index-cols .ix { display: flex; gap: 4pt; break-inside: avoid; padding: 1pt 0; border-bottom: .4pt dotted var(--gris2); hyphens: none; }
 .index-cols .ix .n { flex: 1; } .index-cols .ix .p { font-family: var(--sans); font-weight: 800; color: var(--anth); min-width: 7mm; text-align: right; }
+
+/* ---------- Images (étape 10) ---------- */
+.ph b { color: var(--anth); } .ph small { font-size: 7pt; }
+.intro-row { display: grid; grid-template-columns: 62mm 1fr; gap: 5mm; align-items: stretch; margin-bottom: 1mm; }
+.intro-row .ph { height: auto; min-height: 36mm; margin: 9pt 0 7pt; padding: 3mm; }
+.intro-row .box { margin-top: 9pt; }
+figure.illu-fig { margin: 4pt 0 8pt; }
+.ph.ph-wide { height: 48mm; padding: 3mm; }
+.sit-head { grid-template-columns: 30mm 1fr 44mm; }
+.ph.sit-ph { border-radius: 0; border-width: 0 0 0 1.2pt; padding: 2mm; font-size: 7.5pt; }
+.ph.has-img { border: 0; background: none; padding: 0; overflow: hidden; }
+.ph.has-img img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 3pt; }
+
+.cover .ph.illu { flex: 1; } .cover .ph.illu.has-img { min-height: 0; }
+.cover .ph.illu.has-img img { border-radius: 4pt; }
+.ph[data-img] { flex-direction: column; gap: 1.5mm; } .ph[data-img] br { display: none; }

@@ -2,7 +2,7 @@
 // Usage : node e-book/06-360-dans-les-mines/livre/build.mjs          (A4)
 //         PHONE=1 node e-book/06-360-dans-les-mines/livre/build.mjs  (téléphone)
 // Le sommaire est rempli en 2 passes : on cherche « CHAPITRE NN » dans le PDF.
-import { readFileSync, writeFileSync, readdirSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
@@ -17,8 +17,16 @@ mkdirSync(join(ROOT, 'dist'), { recursive: true });
 const body = readdirSync(join(ROOT, 'src')).filter((f) => f.endsWith('.html')).sort()
   .map((f) => readFileSync(join(ROOT, 'src', f), 'utf8')).join('\n');
 
+// Images reçues : livre/images/XNN.jpg|png|webp remplace le cadre « Image XNN » (images.py, PROMPTS-IMAGES.md).
+const IMGDIR = join(ROOT, 'images');
+const imgFile = (id) => ['jpg', 'jpeg', 'png', 'webp'].map((x) => `${id}.${x}`).find((f) => existsSync(join(IMGDIR, f)));
+const withImages = (b) => b.replace(/<div class="(ph[^"]*)" data-img="([A-Z]\d\d)">.*?<\/div>/g, (m, cls, id) => {
+  const f = imgFile(id);
+  return f ? `<div class="${cls} has-img" data-img="${id}"><img src="images/${f}" alt=""></div>` : m;
+});
+
 function html(pages = {}) {
-  const b = body.replace(/<span class="p" data-(ch|fi|q)="([^"]+)"( data-from="\d\d")?>[^<]*<\/span>/g,
+  const b = withImages(body).replace(/<span class="p" data-(ch|fi|q)="([^"]+)"( data-from="\d\d")?>[^<]*<\/span>/g,
     (m, k, v, from) => `<span class="p" data-${k}="${v}"${from ?? ''}>${pages[k + ':' + v + (from ?? '')] ?? '…'}</span>`);
   return `<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>360° dans les mines</title>
 <link rel="stylesheet" href="styles/mine.css">${PHONE ? '<link rel="stylesheet" href="styles/mine-phone.css">' : ''}</head><body>${b}</body></html>`;

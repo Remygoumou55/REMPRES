@@ -59,3 +59,5 @@ table.codes td:nth-child(4)::before { content: "CNP 2021 : "; font-family: var(-
 table.codes td:nth-child(5)::before { content: "O*NET : "; font-family: var(--sans); font-size: 7.5pt; color: var(--muted); }
 table.codes td:nth-child(6)::before { content: "Autres : "; font-family: var(--sans); font-size: 7.5pt; color: var(--muted); }
 .index-cols { column-count: 1; font-size: 10pt; }
+.sit-head { grid-template-columns: 18mm 1fr; } .ph.sit-ph { grid-column: 1 / -1; height: 40mm; border-width: 1.2pt 0 0 0; }
+.ph.ph-wide { height: 40mm; }

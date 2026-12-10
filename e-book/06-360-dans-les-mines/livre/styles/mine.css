@@ -188,7 +188,9 @@ table.data { font-size: 9pt; } table.data td { padding: 3pt 5pt; }
 
 /* ---- Livre (bloc 1) ---- */
 .chapter { break-before: page; }
-.fiche { break-before: page; }
+.fiche { break-before: auto; margin-top: 10mm; }
+.fiche > .chap-band, .fiche-top { break-after: avoid; }
+.fiche-top, .intro-row { break-inside: avoid; }
 table.data.longue { break-inside: auto; }
 table.data.longue tr { break-inside: avoid; }
 .front { break-before: page; }
@@ -288,3 +290,9 @@ figure.illu-fig { margin: 4pt 0 8pt; }
 .cover .ph.illu { flex: 1; } .cover .ph.illu.has-img { min-height: 0; }
 .cover .ph.illu.has-img img { border-radius: 4pt; }
 .ph[data-img] { flex-direction: column; gap: 1.5mm; } .ph[data-img] br { display: none; }
+/* Glossaire compact sur deux colonnes (audit 360) */
+.gloss-cols { column-count: 2; column-gap: 7mm; font-size: 8.8pt; line-height: 1.32; margin: 4pt 0 8pt; }
+.gloss-cols .gl-l { font-family: var(--sans); font-weight: 900; font-size: 10pt; color: var(--jaune); background: var(--anth); padding: 1pt 6pt; margin: 5pt 0 3pt; break-after: avoid; break-inside: avoid; }
+.gloss-cols .gl { margin: 0 0 3.5pt; break-inside: avoid; hyphens: auto; }
+.gloss-cols .gl i { color: var(--muted); }
+.gloss-cols .gl-pro { display: block; color: var(--muted); font-size: 8.3pt; }

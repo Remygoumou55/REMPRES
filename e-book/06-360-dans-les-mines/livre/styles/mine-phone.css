@@ -61,3 +61,4 @@ table.codes td:nth-child(6)::before { content: "Autres : "; font-family: var(--s
 .index-cols { column-count: 1; font-size: 10pt; }
 .sit-head { grid-template-columns: 18mm 1fr; } .ph.sit-ph { grid-column: 1 / -1; height: 40mm; border-width: 1.2pt 0 0 0; }
 .ph.ph-wide { height: 40mm; }
+.gloss-cols { column-count: 1; font-size: 9.5pt; }

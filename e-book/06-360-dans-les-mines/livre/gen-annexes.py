@@ -3,7 +3,7 @@
 
 Usage : python3 gen-annexes.py
 - A : glossaire, construit à partir des tableaux « Les mots de la page » de tous les chapitres
-  (premier sens rencontré), plus les faux amis du chapitre 6.
+  (premier sens rencontré), présentés sur deux colonnes ; renvoi aux faux amis du chapitre 6.
 - B : codes officiels des 60 métiers en fiche complète (codes relevés à l'étape 4 et cités dans les fiches).
 - C : repères par pays (uniquement ce que le livre dit déjà, chapitres 7 à 22).
 - D : sources de tous les chapitres, regroupées, avec niveau de preuve et chapitres qui les citent.
@@ -73,25 +73,19 @@ def annexe_a():
     out.append('''  <div class="box simple"><span class="bt">En simple</span>
     <p>Un mot de chantier peut changer de sens d'un site à l'autre. <span class="cle">Si un mot n'est pas clair, demande ce qu'il veut dire sur ton site, surtout quand il s'agit d'une consigne de sécurité.</span></p>
   </div>
-  <table class="data compact longue gloss">
-    <tr><th style="width:19%">Mot</th><th style="width:27%">En simple</th><th>En pro</th><th style="width:17%">Anglais</th></tr>
+  <div class="gloss-cols">
 ''')
     letter = ''
     for k, c in rows:
         l = k[0].upper()
         if l != letter:
             letter = l
-            out.append(f'    <tr class="lettre"><td colspan="4">{l}</td></tr>\n')
-        out.append(f'    <tr><td><b>{c[0]}</b></td><td>{c[1]}</td><td>{c[2]}</td><td><i>{c[3]}</i></td></tr>\n')
-    out.append('  </table>\n')
-    # Faux amis repris du chapitre 6
-    ch6 = open(os.path.join(SRC, '60-ch06.html'), encoding='utf-8').read()
-    fa = re.search(r'<h2>Les faux amis</h2>.*?(<table class="data">.*?</table>)', ch6, re.S).group(1)
-    fa = fa.replace('<table class="data">', '<table class="data compact">')
+            out.append(f'    <div class="gl-l">{l}</div>\n')
+        en = f' <i>({c[3]})</i>' if txt(c[3]) not in ('', '—') and txt(c[3]).lower() != txt(c[0]).lower() else ''
+        out.append(f'    <p class="gl"><b>{c[0]}</b>{en} — {c[1]} <span class="gl-pro">En pro : {c[2]}</span></p>\n')
+    out.append('  </div>\n')
     out.append(f'''
-  <h2>Les faux amis</h2>
-  <p>Ces mots trompent, parce qu'ils ne veulent pas dire la même chose d'un site à l'autre ou d'une langue à l'autre (tableau repris du chapitre 6).</p>
-  {fa}
+  <p class="small"><b>Faux amis</b> (foreur, surintendant, superviseur, chef de poste, manager, contrôleur…) : ces mots ne veulent pas dire la même chose d'un site ou d'une langue à l'autre ; voir le tableau du chapitre 6.</p>
   <p class="small">Sources : les tableaux « Les mots de la page » des chapitres 1 à 30 ; quand un mot y figure plusieurs fois, c'est le premier sens donné dans le livre qui est repris ici. Les sens professionnels sont des définitions de travail : le sens exact d'un mot dans une procédure est celui que donne ton site. À vérifier dans les procédures et consignes de votre site.</p>
 </section>
 ''')

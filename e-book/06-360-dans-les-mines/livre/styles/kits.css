@@ -1,0 +1,29 @@
+/* Kits bonus du livre 6 (s'ajoute à mine.css, et à mine-phone.css pour la version téléphone). */
+.kit-cover h1.kit-h1 { font-size: 40pt; line-height: 1; text-transform: none; letter-spacing: -.8pt; margin: 8mm 0 5mm; }
+.kit-cover .kit-sommaire { flex: 1; margin: 10mm 0 8mm; border: 1.2pt solid #6b7280; border-radius: 4pt; padding: 7mm 8mm; font-family: var(--sans); font-size: 12pt; color: #e8eaee; }
+.kit-cover .kit-sommaire b { color: var(--jaune); text-transform: uppercase; letter-spacing: 1.5pt; font-size: 9pt; }
+.kit-cover .kit-sommaire li { margin: 2.5mm 0; }
+.chips span.hr { background: var(--rouge, #b42318); color: #fff; }
+table.fill td { height: 8mm; }
+table.fill td .small { font-size: 8pt; }
+.lignes div { border-bottom: .6pt solid #b8bcc4; height: 7mm; }
+.reflexe { display: flex; gap: 4mm; align-items: flex-start; border-bottom: .6pt solid var(--gris2); padding: 2.4mm 0; break-inside: avoid; }
+.reflexe .rn { font-family: "Inter Display", var(--sans); font-weight: 900; font-size: 20pt; line-height: 1; color: var(--jaune); -webkit-text-stroke: .8pt var(--anth); min-width: 11mm; text-align: center; }
+.reflexe span { color: var(--anth2); font-size: 10pt; }
+ol.quiz li { margin-bottom: 2.5pt; font-size: 10pt; }
+.anim { break-inside: avoid; border: 1.2pt solid var(--anth); border-radius: 3pt; padding: 3mm 4mm; margin: 0 0 4mm; }
+.anim-h { display: flex; gap: 4mm; align-items: flex-start; border-bottom: 1.5pt solid var(--jaune); padding-bottom: 2mm; margin-bottom: 2mm; }
+.anim-h .n { font-family: "Inter Display", var(--sans); font-weight: 900; font-size: 24pt; line-height: 1; color: var(--anth); }
+.anim-h .k { font-family: var(--sans); font-weight: 800; font-size: 7.5pt; letter-spacing: 1.5pt; text-transform: uppercase; color: var(--muted); }
+.anim-h h2 { font-size: 13pt; margin: .5mm 0 1mm; }
+.anim-g { display: grid; grid-template-columns: 1fr 1.15fr; gap: 5mm; }
+.anim-g h3 { font-size: 8.5pt; letter-spacing: 1.2pt; text-transform: uppercase; margin: 0 0 1.5pt; color: var(--anth); }
+.anim-g p, .anim-g li { font-size: 9pt; line-height: 1.35; margin: 0 0 2pt; }
+.anim-g ul, .anim-g ol { margin: 0 0 3pt 12pt; padding: 0; }
+.anim-g .lbl { font-family: var(--sans); font-weight: 800; font-size: 7.5pt; text-transform: uppercase; letter-spacing: .8pt; color: var(--muted); margin-top: 3pt; }
+.parcours { display: flex; gap: 2mm; margin: 3mm 0; }
+.parcours div { flex: 1; background: var(--gris); border-top: 4pt solid var(--jaune); padding: 2.5mm; font-size: 9pt; position: relative; }
+.parcours div b { display: block; font-family: var(--sans); color: var(--anth); font-size: 10pt; }
+.parcours div span { color: var(--anth2); }
+.cv { border: 1.2pt solid var(--anth); border-radius: 3pt; padding: 3mm 5mm; }
+.cv-b { break-inside: avoid; margin-bottom: 3mm; } .cv-b h3 { font-size: 10pt; color: var(--anth); margin: 0 0 1pt; } .cv-b p { font-size: 9pt; color: var(--anth2); margin: 0; }

@@ -44,3 +44,18 @@ table.data { font-size: 10pt; }
 .minerai { display: block; }
 .minerai:not(.small) { break-inside: auto; } .minerai .mh { break-after: avoid; }
 .carte, .niveaux { grid-template-columns: 1fr; }
+/* Annexes : tableaux larges présentés en blocs */
+table.gloss, table.gloss tbody, table.gloss tr, table.gloss td, table.codes, table.codes tbody, table.codes tr, table.codes td { display: block; }
+table.gloss tr:first-child, table.codes tr:first-child { display: none; }
+table.gloss tr, table.codes tr { border-bottom: .6pt solid var(--gris2); padding: 2pt 0; }
+table.gloss td, table.codes td { border: 0 !important; padding: 0 2pt !important; font-size: 9.5pt !important; background: none !important; }
+table.gloss tr.lettre td { background: var(--anth) !important; color: var(--jaune); padding: 1pt 4pt !important; }
+table.gloss td:nth-child(2)::before { content: "En simple : "; font-family: var(--sans); font-size: 7.5pt; color: var(--muted); }
+table.gloss td:nth-child(3)::before { content: "En pro : "; font-family: var(--sans); font-size: 7.5pt; color: var(--muted); }
+table.gloss td:nth-child(4)::before { content: "Anglais : "; font-family: var(--sans); font-size: 7.5pt; color: var(--muted); font-style: normal; }
+table.codes td:nth-child(1)::before { content: "Fiche "; font-family: var(--sans); font-size: 7.5pt; color: var(--muted); }
+table.codes td:nth-child(3)::before { content: "CITP-08 : "; font-family: var(--sans); font-size: 7.5pt; color: var(--muted); }
+table.codes td:nth-child(4)::before { content: "CNP 2021 : "; font-family: var(--sans); font-size: 7.5pt; color: var(--muted); }
+table.codes td:nth-child(5)::before { content: "O*NET : "; font-family: var(--sans); font-size: 7.5pt; color: var(--muted); }
+table.codes td:nth-child(6)::before { content: "Autres : "; font-family: var(--sans); font-size: 7.5pt; color: var(--muted); }
+.index-cols { column-count: 1; font-size: 10pt; }

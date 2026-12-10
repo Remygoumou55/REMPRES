@@ -19,7 +19,7 @@
 @page { size: A4; margin: 16mm 16mm 18mm 16mm;
   @bottom-center { content: counter(page); font-family: "Inter"; font-weight: 800; font-size: 9.5pt; color: var(--anth); }
   @bottom-left { content: "360° dans les mines"; font-family: "Inter"; font-size: 7.5pt; letter-spacing: 1pt; text-transform: uppercase; color: #9aa0a8; }
-  @bottom-right { content: "Version de travail — blocs 1-9"; font-family: "Inter"; font-size: 7.5pt; color: #9aa0a8; }
+  @bottom-right { content: "Version de travail — blocs 1-10"; font-family: "Inter"; font-size: 7.5pt; color: #9aa0a8; }
 }
 @page cover { margin: 0; @bottom-center { content: none; } @bottom-left { content: none; } @bottom-right { content: none; } }
 * { box-sizing: border-box; }
@@ -260,3 +260,15 @@ table.data.compact td, table.data.compact th { font-size: 8.6pt; padding: 3pt 4p
 .danger .dh b { display: inline-flex; align-items: center; justify-content: center; width: 15pt; height: 15pt; border-radius: 50%; background: var(--rouge); color: #fff; font-size: 8.5pt; flex: none; }
 .danger p { margin: 0 0 2pt; font-size: 9pt; line-height: 1.38; }
 h2 { break-after: avoid; page-break-after: avoid; }
+
+/* ---------- Annexes (bloc 10) ---------- */
+.annexe .chap-head .num { font-size: 50pt; }
+table.gloss td { font-size: 8.6pt; line-height: 1.3; }
+table.gloss tr.lettre td, table.gloss tr.lettre:nth-child(even) td { background: var(--anth); color: var(--jaune); font-family: var(--sans); font-weight: 900; font-size: 10pt; padding: 2pt 6pt; }
+table.codes td { font-size: 8.4pt; }
+table.sources-ann td { font-size: 8.6pt; }
+.pays-fiche { break-inside: avoid; } .pays-fiche h2 { margin-top: 8pt; border-left: 4pt solid var(--jaune); padding-left: 6pt; }
+.index-cols { column-count: 2; column-gap: 7mm; font-size: 8.8pt; line-height: 1.3; }
+.index-cols .ix-l { font-family: var(--sans); font-weight: 900; color: var(--anth); font-size: 11pt; border-bottom: 1.2pt solid var(--jaune); margin: 5pt 0 2pt; break-after: avoid; }
+.index-cols .ix { display: flex; gap: 4pt; break-inside: avoid; padding: 1pt 0; border-bottom: .4pt dotted var(--gris2); hyphens: none; }
+.index-cols .ix .n { flex: 1; } .index-cols .ix .p { font-family: var(--sans); font-weight: 800; color: var(--anth); min-width: 7mm; text-align: right; }

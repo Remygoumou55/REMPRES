@@ -11,7 +11,8 @@ Guide pédagogique de référence sur le fonctionnement d'une mine et ses métie
 | Enquête | 8 agents de recherche M1 à M8 | ✅ 8 rapports reçus (~49 000 mots) dans `recherches/`, mais sources vues en extraits seulement (réseau bloqué) |
 | Vérification | V1 (textes internationaux), V2 (chiffres), V3 (lois nationales), V4 (métiers + glossaire) : ✅ terminés (~80 sources lues en entier). V5 (loi sud-africaine + Code du cyanure) : ✅ terminé |
 | 4 | Cartographie niveau 2 (métiers et postes) | ✅ v0.1 livrée — `ETAPE-4-CARTOGRAPHIE-NIVEAU-2-METIERS.md` (~200 postes, hiérarchie, faux amis) |
-| 5 | Validation du niveau 2 | ⏳ En attente du client |
+| 5 | Validation du niveau 2 | ✅ Validé le 10 déc. 2026 : liste conservée ; fiche complète (20 rubriques) pour ~60 métiers clés, fiche courte pour les autres ; codes officiels en annexe ; encadrés « Le grade ne donne pas toujours l'autorité » et « Lire une offre d'emploi minière » |
+| 6 | Cartographie niveau 3 (variantes) | ⏳ Enquête W1–W4 en cours |
 | 4 à 11 | Métiers, variantes, plan, rédaction, situations, images, contrôle qualité | ⏸ Pas commencé (interdit avant validation) |
 
 ## Règles propres à ce livre

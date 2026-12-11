@@ -296,3 +296,6 @@ figure.illu-fig { margin: 4pt 0 8pt; }
 .gloss-cols .gl { margin: 0 0 3.5pt; break-inside: avoid; hyphens: auto; }
 .gloss-cols .gl i { color: var(--muted); }
 .gloss-cols .gl-pro { display: block; color: var(--muted); font-size: 8.3pt; }
+/* Images : la hauteur suit le texte voisin, l'image ne pousse plus la mise en page (lot final) */
+.intro-row .ph.has-img, .ph.sit-ph.has-img { position: relative; }
+.intro-row .ph.has-img img, .ph.sit-ph.has-img img { position: absolute; inset: 0; }

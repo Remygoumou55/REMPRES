@@ -336,7 +336,7 @@ def annexe_c():
     <li>L'employeur a une obligation générale de sécurité et fournit les équipements de protection ; le travailleur respecte les consignes et porte ses protections (chapitre 9).</li>
     <li>Le repos hebdomadaire est d'au moins 24 heures dans tous les codes du travail lus.</li>
     <li>Plusieurs codes miniers demandent de déclarer immédiatement les accidents graves à l'administration des mines et des règles de sécurité propres au site, portées à la connaissance du personnel (chapitre 8).</li>
-    <li>La Convention 176 de l'OIT était ratifiée en 2018 par sept pays africains : Afrique du Sud, Botswana, Guinée, Maroc, Mozambique, Zambie et Zimbabwe (liste à jour : base NORMLEX de l'OIT).</li>
+    <li>La Convention 176 de l'OIT est ratifiée notamment par l'Afrique du Sud, le Botswana, la Guinée, le Mozambique, la Zambie et le Zimbabwe (liste à jour : base NORMLEX de l'OIT).</li>
   </ul>
   <p class="small">Les codes miniers et règlements du Maroc et d'autres pays ont été consultés, mais ce livre n'en tire pas de règle précise : ils ne figurent donc pas dans les fiches ci-dessous.</p>
 ''')
@@ -363,7 +363,8 @@ NIV = {'T': 'Texte officiel lu', 'N': 'Norme ou guide volontaire lu', 'D': 'Donn
 SOURCES = [
     ('Textes internationaux', [
         ("OIT, Convention n° 176 sur la sécurité et la santé dans les mines, 1995", 'Pays qui l\'ont ratifiée', 'T', r'Convention n° 176|C176'),
-        ("OIT, note technique de 2018 sur la Convention n° 176 (ratifications africaines) ; communiqué OIT de juin 2026", 'International', 'D', r'note technique'),
+        ("OIT, communiqué de juin 2026 (36e ratification de la Convention n° 176)", 'International', 'D', r'36e ratification'),
+        ("IndustriALL Global Union, articles sur les ratifications africaines de la Convention n° 176", 'International', 'P', r'IndustriALL'),
         ("OIT, Convention n° 155 sur la sécurité et la santé des travailleurs, 1981", 'Pays qui l\'ont ratifiée', 'T', r'Convention n° 155'),
         ("OIT, Recommandation n° 183, 1995", 'International', 'N', r'Recommandation n° 183'),
         ("OIT, recueil de directives pratiques « Sécurité et santé dans les mines à ciel ouvert », 2018", 'International (non obligatoire)', 'N', r'ciel ouvert|recueil 2018'),
@@ -400,6 +401,7 @@ SOURCES = [
         ("Sénégal, décret 2006-1257 (risques chimiques)", 'Sénégal', 'T', r'2006-1257'),
         ("Namibie, Radiation Protection and Waste Disposal Regulations, GN 221 de 2011", 'Namibie', 'T', r'GN 221'),
         ("Zambie, Employment Code Act 2019", 'Zambie', 'T', r'Employment Code'),
+        ("Zambie, Occupational Health and Safety Act n° 16 de 2025", 'Zambie', 'T', r'Occupational Health and Safety Act n° 16'),
         ("Codes et règlements miniers consultés : Ghana, RDC, Guinée, Mali, Burkina Faso, Côte d'Ivoire, Sénégal, Maroc", 'Plusieurs pays', 'T', r'Codes et règlements miniers lus'),
     ]),
     ('Statistiques et rapports publics', [

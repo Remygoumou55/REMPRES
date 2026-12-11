@@ -110,3 +110,8 @@ Le détail mot pour mot est dans `conversations/HISTORIQUE-CONVERSATIONS.md`.
 - Angle refusé par le client (« lis le livre » / danger). Nouvel angle : partir du rêve et des désirs de chaque groupe (salaire, stabilité, famille, fierté, monter en grade, gagner du temps), le livre étant le chemin.
 - Règle d'honnêteté : le livre ne contient ni grille de salaires, ni chapitre anti-arnaques, ni offres d'emploi → la pub ne le promet pas.
 - Nouveau plan V1–V5 / C1–C5, entonnoir WhatsApp + extrait gratuit, tests A/B des accroches. En attente de validation.
+
+## 11 déc. 2026 — Campagne : plan validé, scripts écrits (marketing/03)
+- Le client a validé le plan de l'étude 2 (« oui »).
+- 5 scripts vidéo plan par plan (9:16, sous-titres, voix off, prompts des nouvelles images, 3 versions d'accroche pour V1) et 5 visuels (textes à poser, images du livre réutilisées).
+- Texte toujours ajouté dans Canva/CapCut, jamais par l'IA. Mentions « Cas fictif » et « Aucune promesse d'emploi ». Réponses WhatsApp MINE / CHEF / DEVIS.
